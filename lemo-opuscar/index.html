@@ -1,0 +1,945 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-palette="portfolio-blue" data-font="portfolio">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lemo-Opuscar: فيديو أنيميشن كامل بالكود، بـ Claude Code | Jameel Ai</title>
+<meta name="description" content="دليل مجاني من Jameel Ai: Lemo-Opuscar، skill ببلاش حق Claude Code فيه 99 ستايل يسوي لك فيديو أنيميشن كامل بالكود.">
+<meta name="theme-color" content="#C8FF2E">
+<meta property="og:title" content="Lemo-Opuscar: فيديو أنيميشن كامل بالكود، بـ Claude Code">
+<meta property="og:description" content="دليل مجاني من Jameel Ai">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=Sora:wght@400;700;800&display=swap" rel="stylesheet">
+
+<script>
+/* palette preview: ?palette=matcha etc. (default = data-palette on <html>) */
+(function(){var p=new URLSearchParams(location.search).get("palette");if(p&&/^[a-z-]+$/.test(p))document.documentElement.dataset.palette=p;
+var fo=new URLSearchParams(location.search).get("font");if(fo==="portfolio")document.documentElement.dataset.font="portfolio";})();
+</script>
+<style>
+/* =========================================================
+   THEME: swap these to re-skin every freebie page
+   ========================================================= */
+:root{
+  --lime:#C8FF2E;      /* brand block */
+  --ink:#0D0D0D;       /* text, borders, hard shadows */
+  --white:#FFFFFF;
+  --paper:#FFFBEF;     /* page background */
+  --pink:#FF3EA5;
+  --sky:#5CE1FF;
+  --sun:#FFE14D;
+  --violet:#8B5CFF;
+  --muted:#4a4a4a;
+  --r:22px;
+  --bw:3px;
+  --sh:-5px 5px 0 var(--ink);   /* hard offset shadow (RTL: bottom-left) */
+  --sh-sm:-3px 3px 0 var(--ink);
+  --f-display:"Lalezar","Rubik",system-ui,sans-serif;
+  --f-body:"Rubik",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;
+  /* SKOOL BLOCK colors */
+  --skool-bg:var(--ink);
+  --skool-fg:var(--white);
+  --skool-accent:var(--lime);
+  --sticky-bg:var(--lime);
+}
+
+/* =========================================================
+   PALETTES: pick one in <html data-palette="...">.
+   Preview any with ?palette=name in the URL.
+   ========================================================= */
+/* premium set: 1 dark anchor + 1 metal accent + neutrals */
+/* portfolio set: same colors as jameellzx.github.io */
+[data-palette="portfolio"],[data-palette="portfolio-type"]{--lime:#BDB3A3;--ink:#0E141C;--paper:#F1EEE8;--pink:#314B6E;--sky:#C9D3DD;--sun:#DCD5C9;--violet:#607EA2;--muted:#4E5B6A}
+[data-palette="portfolio-blue"]{--lime:#8197AC;--ink:#0E141C;--paper:#F1EEE8;--pink:#314B6E;--sky:#C9D3DD;--sun:#DCD5C9;--violet:#607EA2;--muted:#4E5B6A}
+[data-palette="portfolio-type"]{--f-display:"IBM Plex Sans Arabic","Sora",system-ui,sans-serif;--f-body:"IBM Plex Sans Arabic","Sora",system-ui,sans-serif}
+[data-palette="portfolio-type"] h1,[data-palette="portfolio-type"] h2,[data-palette="portfolio-type"] h3,[data-palette="portfolio-type"] .sticker,[data-palette="portfolio-type"] .track span,[data-palette="portfolio-type"] .hero .sub,[data-palette="portfolio-type"] .sk-sub{font-weight:700;letter-spacing:-.01em}
+[data-palette="emerald"]{--lime:#E6D9B8;--ink:#0C3C2D;--paper:#FAF6EE;--pink:#9C7A2E;--sky:#DCE5DE;--sun:#EEE2C3;--violet:#2F6B55;--muted:#55605a}
+[data-palette="noir"]{--lime:#D8C08C;--ink:#0B0B0B;--paper:#F7F3EA;--pink:#8C6A2C;--sky:#E9E2D2;--sun:#EBDDB5;--violet:#5A4A2A;--muted:#5a564e}
+[data-palette="navy"]{--lime:#E4DAC6;--ink:#0E1B2C;--paper:#F8F6F1;--pink:#8E2C36;--sky:#D6DDE5;--sun:#ECE0C4;--violet:#3A5574;--muted:#4f5864}
+[data-palette="bordeaux"]{--lime:#EBD8C6;--ink:#2B0E13;--paper:#FBF7F2;--pink:#7A1F2B;--sky:#E8DBD4;--sun:#EFDDBB;--violet:#5C2A34;--muted:#64504f}
+[data-palette="teal"]{--lime:#A9D9D2;--ink:#0F2F2D;--paper:#FAF8F3;--pink:#0D7F79;--sky:#DAEEEA;--sun:#F0E5CB;--violet:#2E6B65;--muted:#4b5e5b}
+[data-palette="orange"]{--lime:#EE8E45;--ink:#2A1C13;--paper:#FBF6EE;--pink:#A84A18;--sky:#EBDFD1;--sun:#F4D9B2;--violet:#6B4A33;--muted:#5e5048}
+[data-palette="stone"]{--lime:#D8D1C1;--ink:#2A2925;--paper:#F4F1EA;--pink:#6E6858;--sky:#E5E1D7;--sun:#EAE0CA;--violet:#8A8170;--muted:#5d5a53}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{font-family:var(--f-body);background:var(--paper);color:var(--ink);line-height:1.75;font-size:18px;overflow-x:hidden;
+  background-image:radial-gradient(rgba(13,13,13,.09) 1.2px,transparent 1.2px);background-size:18px 18px}
+a{color:inherit}
+svg{display:block;max-width:100%}
+.wrap{width:min(1000px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--f-display);font-weight:400;line-height:1.2}
+h2{font-size:clamp(36px,9vw,56px)}
+h3{font-size:22px}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px;border-radius:8px}
+section{padding:72px 0}
+.label{display:inline-block;font-weight:900;font-size:13px;background:var(--ink);color:var(--lime);padding:4px 12px;border-radius:99px;margin-bottom:12px}
+.big{font-size:20px;max-width:560px;margin-top:12px}
+
+/* ---------- buttons, cards, stickers ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font:900 18px/1.2 var(--f-body);text-decoration:none;
+  padding:16px 24px;border:var(--bw) solid var(--ink);border-radius:16px;box-shadow:var(--sh);cursor:pointer;min-height:56px;
+  background:var(--white);color:var(--ink);transition:transform .12s ease,box-shadow .12s ease;-webkit-tap-highlight-color:transparent}
+.btn:hover{transform:translate(1px,-1px);box-shadow:-6px 6px 0 var(--ink)}
+.btn:active{transform:translate(-5px,5px);box-shadow:0 0 0 var(--ink)}
+.btn-ink{background:var(--ink);color:var(--lime);box-shadow:-5px 5px 0 var(--pink)}
+.btn-ink:hover{box-shadow:-6px 6px 0 var(--pink)}
+.btn-ink:active{box-shadow:0 0 0 var(--pink)}
+.btn-lime{background:var(--lime)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-block{width:100%}
+.card{background:var(--white);border:var(--bw) solid var(--ink);border-radius:var(--r);box-shadow:var(--sh)}
+.sticker{display:inline-flex;align-items:center;font-family:var(--f-display);font-size:18px;line-height:1;padding:9px 16px 7px;
+  border:var(--bw) solid var(--ink);border-radius:99px;box-shadow:var(--sh-sm);background:var(--pink);color:var(--white);transform:rotate(-4deg)}
+.sticker:hover{animation:wob .5s ease}
+@keyframes wob{0%,100%{transform:rotate(-4deg)}30%{transform:rotate(4deg) scale(1.06)}60%{transform:rotate(-7deg)}}
+.pop{animation:pop .45s cubic-bezier(.3,1.6,.5,1)}
+@keyframes pop{0%{transform:scale(1)}40%{transform:scale(.94) rotate(-1.5deg)}100%{transform:scale(1)}}
+
+/* ---------- inline Skool nudge (one line after each guide section) ---------- */
+.nudge{display:flex;align-items:center;gap:12px;margin-top:40px;padding:16px 18px;border:2px dashed var(--ink);border-radius:18px;
+  text-decoration:none;font-size:17px;line-height:1.55;font-weight:500;background:var(--white);transition:transform .15s,box-shadow .15s}
+.nudge:hover{transform:translate(1px,-1px);box-shadow:var(--sh-sm)}
+.nudge:active{transform:translate(-3px,3px);box-shadow:none}
+.nudge b{background:linear-gradient(transparent 55%,var(--lime) 55%);font-weight:900}
+.nudge .ar{width:38px;height:38px;flex:none;border-radius:50%;background:var(--ink);color:var(--lime);display:grid;place-items:center;transition:transform .2s}
+.nudge .ar svg{width:18px;height:18px}
+.nudge:hover .ar{transform:translateX(-4px)}
+.dark .nudge{background:transparent;border-color:rgba(255,255,255,.35)}
+.dark .nudge b{background:none;color:var(--lime)}
+.dark .nudge .ar{background:var(--lime);color:var(--ink)}
+
+/* ---------- header ---------- */
+.top{position:sticky;top:0;z-index:40;background:var(--lime);border-bottom:var(--bw) solid var(--ink)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0}
+.handle{min-width:0;font-weight:900;font-size:14px;text-decoration:none;display:flex;align-items:center;gap:8px}
+.handle i{width:30px;height:30px;border-radius:50%;background:var(--ink);color:var(--lime);display:grid;place-items:center;font-style:normal;font-family:var(--f-display);font-size:17px}
+.handle span{direction:ltr}
+.join{white-space:nowrap;flex:none;font:900 14px/1 var(--f-body);text-decoration:none;background:var(--ink);color:var(--lime);padding:10px 16px;border-radius:12px;border:2px solid var(--ink);box-shadow:-3px 3px 0 var(--pink);transition:transform .1s,box-shadow .1s}
+.join:active{transform:translate(-3px,3px);box-shadow:none}
+
+/* ---------- hero ---------- */
+.hero{background:var(--lime);padding:32px 0 56px;border-bottom:var(--bw) solid var(--ink);overflow:hidden}
+.hero .wrap{display:grid;gap:40px;align-items:center}
+.hero .sticker{margin-bottom:18px}
+.hero h1{font-size:clamp(76px,23vw,140px);line-height:.95;direction:ltr;text-align:right}
+.hero h1 span{display:inline-block;background:var(--ink);color:var(--lime);padding:8px 18px 0;border-radius:20px;transform:rotate(-2deg)}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.badge{font-weight:900;font-size:13px;padding:5px 12px;border:2px solid var(--ink);border-radius:99px;background:var(--white)}
+.badge:nth-child(2){background:var(--sky)}.badge:nth-child(3){background:var(--sun)}
+.hero .sub{font-family:var(--f-display);font-size:clamp(26px,7vw,38px);line-height:1.3;margin-top:14px;max-width:600px}
+.hero .ctas{display:grid;gap:14px;margin-top:28px;max-width:560px}
+@media (min-width:520px){.hero .ctas{grid-template-columns:1fr 1fr}}
+.art{position:relative;max-width:360px;width:100%;margin-inline:auto}
+.art .card{overflow:hidden;transform:rotate(2deg)}
+.art .tag{position:absolute;font:900 13px/1 var(--f-body);border:2px solid var(--ink);border-radius:10px;padding:7px 10px;box-shadow:var(--sh-sm)}
+.art .t1{top:-12px;left:12%;background:var(--sky);transform:rotate(-6deg)}
+.art .t2{bottom:-12px;right:14%;background:var(--sun);transform:rotate(4deg)}
+.float{animation:fl 3.4s ease-in-out infinite}
+.float2{animation:fl 4.2s ease-in-out infinite reverse}
+@keyframes fl{50%{transform:translateY(-7px)}}
+
+/* ---------- ticker ---------- */
+.marquee{display:block;background:var(--ink);color:var(--lime);overflow:hidden;text-decoration:none;direction:ltr;border-bottom:var(--bw) solid var(--ink)}
+.track{display:flex;width:max-content;animation:mq 30s linear infinite}
+.marquee:hover .track{animation-play-state:paused}
+.track span{direction:rtl;font-family:var(--f-display);font-size:21px;white-space:nowrap;padding:12px 0 8px}
+.track span::after{content:"✦";margin:0 22px;color:var(--pink)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* ---------- about ---------- */
+.flow{list-style:none;display:grid;gap:10px;margin-top:24px;counter-reset:f;max-width:560px}
+.flow li{display:flex;align-items:center;gap:14px;font-weight:700;font-size:18px;padding:10px 14px;border:2px solid var(--ink);border-radius:14px;background:var(--white)}
+.flow li::before{counter-increment:f;content:counter(f);width:32px;height:32px;flex:none;display:grid;place-items:center;border-radius:50%;border:2px solid var(--ink);font-weight:900;font-size:15px;background:var(--pink);color:var(--white)}
+.flow li:nth-child(2)::before{background:var(--sky);color:var(--ink)}
+.flow li:nth-child(3)::before{background:var(--sun);color:var(--ink)}
+.flow li:last-child{background:var(--lime)}
+.flow li:last-child::before{background:var(--ink);color:var(--lime)}
+.oss{display:inline-block;margin-top:20px;font-size:16px;background:var(--violet);color:var(--white);padding:10px 16px;border:var(--bw) solid var(--ink);border-radius:14px;box-shadow:var(--sh-sm)}
+.oss a{font-weight:900}
+
+/* ---------- steps ---------- */
+.prog{margin:24px 0 20px}
+.prog-label{font-weight:900;font-size:15px;margin-bottom:6px;display:flex;justify-content:space-between}
+.bar{height:18px;border:var(--bw) solid var(--ink);border-radius:99px;background:var(--white);overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:repeating-linear-gradient(-45deg,var(--lime) 0 10px,color-mix(in srgb,var(--lime) 82%,#000) 10px 20px);border-left:var(--bw) solid var(--ink);transition:width .4s cubic-bezier(.3,1.4,.5,1)}
+.steps{list-style:none;display:grid;gap:14px}
+.step{width:100%;display:flex;gap:16px;align-items:center;padding:16px 18px;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:transform .12s,box-shadow .12s,background .2s}
+.step:active{transform:translate(-5px,5px);box-shadow:none}
+.step .n{width:48px;height:48px;flex:none;border:var(--bw) solid var(--ink);border-radius:14px;display:grid;place-items:center;font-family:var(--f-display);font-size:26px;padding-top:4px;transition:background .2s;transform:rotate(-4deg)}
+.steps li:nth-child(1) .n{background:var(--pink);color:var(--white)}
+.steps li:nth-child(2) .n{background:var(--sky)}
+.steps li:nth-child(3) .n{background:var(--sun)}
+.steps li:nth-child(4) .n{background:var(--violet);color:var(--white)}
+.step .tx{flex:1}
+.step .tx b{display:block;font-size:19px;line-height:1.4}
+.step .tx small{font-size:15px;color:var(--muted)}
+.step .tx a{font-weight:900;color:var(--ink)}
+.step .ck{width:30px;height:30px;flex:none;border:var(--bw) solid var(--ink);border-radius:50%;display:grid;place-items:center;background:var(--white)}
+.step .ck svg{width:16px;height:16px;opacity:0;transform:scale(.3);transition:.25s cubic-bezier(.3,1.6,.5,1)}
+.step[aria-pressed="true"]{background:var(--lime)}
+.steps li .step[aria-pressed="true"] .n{background:var(--ink);color:var(--lime)}
+.step[aria-pressed="true"] .ck{background:var(--ink);color:var(--lime)}
+.step[aria-pressed="true"] .ck svg{opacity:1;transform:scale(1)}
+.done-msg{margin-top:18px;font-weight:900;font-size:19px;display:none;text-align:center}
+.done-msg.show{display:block;animation:pop .5s}
+
+/* ---------- features (dark) ---------- */
+.dark{background:var(--ink);color:var(--white)}
+.dark h2{color:var(--lime)}
+.feats{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:30px}
+.feat{color:var(--ink);border:var(--bw) solid var(--white);border-radius:18px;padding:16px 14px;box-shadow:-5px 5px 0 var(--lime);cursor:pointer;-webkit-tap-highlight-color:transparent}
+.feat:nth-child(4n+1){background:var(--lime)}.feat:nth-child(4n+2){background:var(--sky)}.feat:nth-child(4n+3){background:var(--sun)}.feat:nth-child(4n+4){background:var(--pink);color:var(--white)}
+.feat:nth-child(4n+4) p{color:var(--white)}
+.feat .ic{width:42px;height:42px;border:var(--bw) solid var(--ink);border-radius:12px;background:var(--white);color:var(--ink);display:grid;place-items:center;margin-bottom:10px}
+.feat .ic svg{width:22px;height:22px}
+.feat h3{font-size:17px;line-height:1.3;font-family:var(--f-body);font-weight:900}
+.feat p{font-size:14.5px;line-height:1.5;margin-top:4px;color:#2a2a2a}
+
+/* ---------- mid Skool break ---------- */
+.mid{background:var(--pink);color:var(--white);border-block:var(--bw) solid var(--ink);text-align:center}
+.mid h2{max-width:640px;margin-inline:auto}
+.mid p{font-size:19px;max-width:540px;margin:14px auto 28px}
+.mid .sticker{background:var(--lime);color:var(--ink);margin-bottom:18px}
+
+/* ---------- warning ---------- */
+.warn{display:flex;gap:16px;padding:22px;border-style:dashed;background:var(--sun)}
+.warn .ic{width:48px;height:48px;flex:none;background:var(--ink);color:var(--sun);border-radius:14px;display:grid;place-items:center}
+.warn .ic svg{width:26px;height:26px}
+.warn h3{font-size:24px}
+.warn p{font-size:17px;margin-top:4px}
+
+/* ---------- links block ---------- */
+.links{padding:6px 18px;margin-top:26px}
+.lnk{display:flex;align-items:center;gap:14px;padding:16px 0;border-bottom:2px solid rgba(13,13,13,.1)}
+.lnk:last-child{border-bottom:0}
+.lnk .ic{width:44px;height:44px;flex:none;border:2px solid var(--ink);border-radius:12px;display:grid;place-items:center;background:var(--lime)}
+.lnk:nth-child(2) .ic{background:var(--sky)}.lnk:nth-child(3) .ic{background:var(--sun)}.lnk:nth-child(4) .ic{background:var(--pink);color:var(--white)}
+.lnk .ic svg{width:22px;height:22px}
+.lnk .tx{flex:1;min-width:0}
+.lnk .tx a{font-weight:900;font-size:18px;text-decoration:none;display:block;line-height:1.4}
+.lnk .tx a:hover{text-decoration:underline}
+.lnk .tx small{display:block;font-size:13px;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;direction:ltr;text-align:right}
+.copy{flex:none;font:900 13px/1 var(--f-body);padding:10px 12px;border:2px solid var(--ink);border-radius:10px;background:var(--white);cursor:pointer;box-shadow:var(--sh-sm);min-width:62px;transition:transform .1s}
+.copy:active{transform:translate(-3px,3px);box-shadow:none}
+.copy.ok{background:var(--ink);color:var(--lime)}
+
+/* ---------- SKOOL OFFER (shared block) ---------- */
+.skool{background:var(--skool-bg);color:var(--skool-fg)}
+.skool h2 em{font-style:normal;color:var(--skool-accent)}
+.skool .big{color:#dcdcdc}
+.skool .sticker{background:var(--skool-accent);color:var(--ink);margin-bottom:18px}
+.sk-grid{display:grid;gap:40px;align-items:start}
+.sk-sub{font-family:var(--f-display);font-size:28px;margin:40px 0 16px;color:var(--skool-accent)}
+.perks{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.perk{background:color-mix(in srgb,var(--ink) 88%,#fff);border:2px solid color-mix(in srgb,var(--ink) 72%,#fff);border-radius:16px;padding:16px 14px;transition:border-color .2s,transform .15s}
+.perk:hover{border-color:var(--skool-accent);transform:translateY(-3px)}
+.perk .ic{width:40px;height:40px;border-radius:12px;background:var(--skool-accent);color:var(--ink);display:grid;place-items:center;margin-bottom:10px}
+.perk:nth-child(2) .ic{background:var(--sky)}.perk:nth-child(3) .ic{background:var(--sun)}.perk:nth-child(4) .ic{background:var(--pink);color:var(--white)}
+.perk .ic svg{width:22px;height:22px}
+.perk b{display:block;font-size:16.5px;line-height:1.4}
+.curr{list-style:none;counter-reset:c;display:grid;gap:10px}
+.curr li{display:flex;gap:12px;align-items:flex-start;background:var(--white);color:var(--ink);border-radius:16px;padding:12px 14px;box-shadow:-4px 4px 0 var(--skool-accent)}
+.curr li::before{counter-increment:c;content:counter(c);width:32px;height:32px;flex:none;display:grid;place-items:center;border-radius:10px;background:var(--ink);color:var(--skool-accent);font-family:var(--f-display);font-size:19px;padding-top:3px}
+.curr b{display:block;font-size:17px;line-height:1.5}
+.curr small{display:block;font-size:14px;color:var(--muted);line-height:1.55}
+.honest{border:2px dashed #555;border-radius:16px;padding:14px 16px;color:#cfcfcf;font-size:15px;margin:28px 0 24px}
+.honest b{color:var(--white)}
+/* TEMPLATE: Jameel photo placeholder style */
+.photo{aspect-ratio:4/5;max-width:340px;width:100%;margin-inline:auto;border:var(--bw) solid var(--white);border-radius:var(--r);box-shadow:-6px 6px 0 var(--skool-accent);
+  background:repeating-linear-gradient(45deg,color-mix(in srgb,var(--ink) 90%,#fff) 0 14px,color-mix(in srgb,var(--ink) 84%,#fff) 14px 28px);display:grid;place-items:center;text-align:center;color:#9a9a9a;font-weight:700;font-size:14px;position:relative;transform:rotate(-2deg)}
+.photo svg{width:60px;height:60px;margin:0 auto 8px;opacity:.55}
+.photo .sticker{position:absolute;bottom:-16px;right:16px;margin:0;background:var(--pink);color:var(--white)}
+
+/* ---------- final ---------- */
+.final{background:var(--lime);border-top:var(--bw) solid var(--ink);text-align:center;padding:84px 0 90px}
+.final h2{font-size:clamp(44px,12vw,84px);line-height:1.15}
+.final h2 span{background:var(--ink);color:var(--lime);padding:0 14px;border-radius:14px;display:inline-block;transform:rotate(-2deg)}
+.final p{font-size:20px;max-width:520px;margin:16px auto 30px}
+.final .btn{font-size:20px;padding:20px 30px}
+.copy-page{display:block;margin:22px auto 0;background:none;border:0;font:700 15px var(--f-body);text-decoration:underline;cursor:pointer;color:var(--ink)}
+footer{background:var(--ink);color:#bdbdbd;padding:30px 0 calc(120px + env(safe-area-inset-bottom));font-size:14px;text-align:center}
+footer a{color:var(--lime);font-weight:700}
+
+/* ---------- STICKY JOIN BAR (mobile + desktop) ---------- */
+.sticky{position:fixed;inset-inline:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:50;display:flex;align-items:center;gap:10px;
+  max-width:560px;margin-inline:auto;text-decoration:none;color:var(--ink);
+  background:var(--sticky-bg);border:var(--bw) solid var(--ink);border-radius:20px;padding:8px 8px 8px 8px;box-shadow:var(--sh);
+  transition:transform .35s cubic-bezier(.3,1.3,.5,1),opacity .25s}
+.sticky.off{transform:translateY(160%);opacity:0;pointer-events:none}
+.sticky:active{transform:translate(-4px,4px);box-shadow:none}
+.sticky .tx{flex:1;font-size:14px;line-height:1.4;padding-inline-start:8px;font-weight:900}
+.sticky .go{flex:none;display:inline-flex;align-items:center;font:900 17px/1 var(--f-body);background:var(--ink);color:var(--lime);padding:14px 20px;border-radius:14px;box-shadow:-3px 3px 0 var(--pink)}
+@media (prefers-reduced-motion:no-preference){
+  .sticky:not(.off) .go{animation:nudge 5s ease-in-out 2s infinite}
+}
+@keyframes nudge{0%,82%,100%{transform:none}86%{transform:scale(1.1) rotate(-4deg)}90%{transform:scale(1.04) rotate(3deg)}94%{transform:scale(1.08) rotate(-2deg)}}
+
+/* ---------- desktop ---------- */
+@media (min-width:860px){
+  section{padding:100px 0}
+  .hero{padding:64px 0 88px}
+  .hero .wrap{grid-template-columns:1.15fr .85fr}
+  .art{max-width:420px}
+  .feats{grid-template-columns:repeat(4,1fr);gap:18px}
+  .sk-grid{grid-template-columns:1.4fr .6fr}
+  .perks{grid-template-columns:repeat(4,1fr)}
+  .sticky{bottom:20px}
+  .sticky .tx{font-size:15.5px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .track{animation:mq 45s linear infinite!important}  /* the strip always moves, just slower */
+}
+
+/* =========================================================
+   D LAYER: portfolio look (jameellzx.github.io) on palette B
+   soft shadows, pill buttons, halo Skool CTAs, floating header
+   ========================================================= */
+:root{--steel:#314B6E;--pill:320px;--bw:2px;
+  --sh:0 2px 6px rgba(14,20,28,.06),0 18px 44px -10px rgba(14,20,28,.28);
+  --sh-sm:0 2px 4px rgba(14,20,28,.06),0 8px 20px -6px rgba(14,20,28,.22)}
+body{background-image:none}
+
+/* header: floating pill bar like the portfolio nav */
+.top{position:sticky;top:0;z-index:60;background:transparent;border:0;padding:12px 0 0}
+.top .wrap{background:var(--steel);border-radius:var(--pill);padding:8px 8px 8px 18px;box-shadow:var(--sh);display:flex;align-items:center;justify-content:space-between}
+.top .handle{color:#fff}
+.top .handle i{background:#fff;color:var(--steel)}
+.top .join{background:#fff;color:var(--steel);border:0;border-radius:var(--pill);box-shadow:none;padding:10px 18px}
+
+/* buttons: pills, soft */
+.btn{border-radius:var(--pill);border-width:var(--bw)}
+.btn:hover{transform:translateY(-2px);box-shadow:var(--sh)}
+.btn:active{transform:translateY(0);box-shadow:var(--sh-sm)}
+.btn-ink{background:var(--ink);color:#fff;box-shadow:var(--sh-sm)}
+.btn-ink:hover,.btn-ink:active{box-shadow:var(--sh)}
+
+/* THE Skool button: steel pill + halo rings + arrow chip */
+.sk-btn{position:relative;display:inline-flex;align-items:center;justify-content:space-between;gap:14px;
+  background:var(--steel);color:#fff;border:0;border-radius:var(--pill);text-decoration:none;
+  font:800 18px/1.25 var(--f-body);padding:10px 10px 10px 26px;padding-inline-start:26px;min-height:62px;
+  box-shadow:0 0 0 8px rgba(49,75,110,.22),0 0 0 18px rgba(49,75,110,.10),var(--sh);transition:transform .2s,box-shadow .2s}
+.sk-btn:hover{transform:translateY(-2px);box-shadow:0 0 0 10px rgba(49,75,110,.26),0 0 0 22px rgba(49,75,110,.12),var(--sh)}
+.sk-btn .ar{flex:none;width:44px;height:44px;border-radius:50%;background:#fff;color:var(--steel);display:grid;place-items:center;transition:transform .2s}
+.sk-btn .ar svg{width:20px;height:20px}
+.sk-btn:hover .ar{transform:translateX(-4px)}
+.sk-btn small{display:block;font-weight:500;font-size:13px;opacity:.8}
+.on-dark .sk-btn,.sk-btn.on-dark{background:var(--lime);color:var(--ink);box-shadow:0 0 0 8px rgba(129,151,172,.28),0 0 0 18px rgba(129,151,172,.12)}
+.on-dark .sk-btn .ar{background:var(--ink);color:#fff}
+@media (prefers-reduced-motion:no-preference){
+  .sk-btn.pulse{animation:halo 3.2s ease-in-out infinite}
+  @keyframes halo{50%{box-shadow:0 0 0 11px rgba(49,75,110,.26),0 0 0 26px rgba(49,75,110,.07),var(--sh)}}
+}
+.hero .ctas{align-items:center}
+.hero .ctas .sk-btn{width:100%}
+.sk-note{font-size:13.5px;color:var(--muted);margin-top:14px}
+
+/* hero: blue block, floating white pill tags */
+.hero{border-bottom:0}
+.hero h1 span{border-radius:24px;transform:rotate(-1.5deg);box-shadow:var(--sh)}
+.sticker{border-width:0;box-shadow:var(--sh-sm);background:var(--steel)}
+.badge{border:0;box-shadow:var(--sh-sm)}
+.badge:nth-child(2),.badge:nth-child(3){background:#fff}
+.art .card{border:0;box-shadow:var(--sh);border-radius:24px}
+.art .tag{background:#fff!important;border:1.5px solid var(--steel);color:var(--steel);border-radius:var(--pill);box-shadow:var(--sh-sm);padding:8px 14px}
+
+/* ticker */
+.marquee{color:#fff;border:0}
+.track span::after{color:var(--lime)}
+
+/* cards and lists: soft, borderless */
+.card{border:0;box-shadow:var(--sh)}
+.flow li{border:0;box-shadow:var(--sh-sm)}
+.flow li::before{border:0}
+.oss{border:0;background:var(--steel);box-shadow:var(--sh-sm);border-radius:var(--pill);padding:10px 20px}
+.bar{border-width:2px}
+.step .n,.step .ck{border-width:2px}
+.feat{border:0;box-shadow:var(--sh-sm)}
+.feat .ic{border:0}
+.curr li{box-shadow:var(--sh-sm)}
+
+/* nudges: white pill cards with steel arrow chip */
+.nudge{border:0;border-radius:22px;background:#fff;box-shadow:var(--sh-sm);padding:14px 14px 14px 18px}
+.nudge b{color:var(--steel)}
+.nudge .ar{flex:none;width:38px;height:38px;border-radius:50%;background:var(--steel);color:#fff;display:grid;place-items:center;margin-inline-start:auto}
+.nudge .ar svg{width:18px;height:18px}
+.dark .nudge{background:color-mix(in srgb,var(--ink) 82%,#fff);color:#fff}
+.dark .nudge b{color:var(--lime)}
+
+/* Skool offer: who-it's-for list */
+.fit{list-style:none;display:grid;gap:10px;margin-top:22px}
+.fit li{display:flex;gap:12px;align-items:flex-start;font-size:17px;line-height:1.55}
+.fit li::before{content:"";flex:none;width:22px;height:22px;margin-top:4px;border-radius:50%;
+  background:var(--lime) url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="%230E141C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>') center/14px no-repeat}
+.skool .photo{border-width:0}
+.skool .offer-cta{margin-top:30px}
+.skool .sk-btn{width:100%}
+
+/* final */
+.final{border-top:0}
+.final .sk-btn{font-size:20px;min-height:68px;padding-inline-start:30px}
+
+/* sticky bar: steel pill */
+.sticky{background:var(--steel);color:#fff;border:0;border-radius:var(--pill);padding:8px 8px 8px 8px;box-shadow:0 0 0 6px rgba(49,75,110,.18),var(--sh)}
+.sticky .go{background:#fff;color:var(--steel);border-radius:var(--pill);box-shadow:none}
+
+/* hero Skool button: white on the blue block so it pops */
+.hero .ctas{grid-template-columns:1fr!important;max-width:520px}
+.hero .sk-btn{background:#fff;color:var(--ink);box-shadow:0 0 0 8px rgba(255,255,255,.35),0 0 0 18px rgba(255,255,255,.15),var(--sh)}
+.hero .sk-btn .ar{background:var(--steel);color:#fff}
+.hero .sk-btn small{color:var(--steel);opacity:1}
+@media (prefers-reduced-motion:no-preference){
+  .hero .sk-btn.pulse{animation:halo-w 3.2s ease-in-out infinite}
+  @keyframes halo-w{50%{box-shadow:0 0 0 11px rgba(255,255,255,.45),0 0 0 26px rgba(255,255,255,.12),var(--sh)}}
+}
+.hero .btn-ink{min-height:62px}
+.nudge b{text-decoration:none;border-bottom:2px solid color-mix(in srgb,var(--steel) 35%,transparent)}
+
+.photo.has-img{background:none;overflow:visible}
+.photo.has-img img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;border-radius:var(--r)}
+.mid{background:var(--steel);border:0}
+.mid .sk-btn{background:#fff;color:var(--ink);box-shadow:0 0 0 8px rgba(255,255,255,.22),0 0 0 18px rgba(255,255,255,.08),var(--sh)}
+.mid .sk-btn .ar{background:var(--steel);color:#fff}
+.dark .nudge .ar{background:var(--lime);color:var(--ink)}
+
+/* portfolio fonts (preview with ?font=portfolio; make default with data-font="portfolio" on <html>) */
+[data-font="portfolio"]{--f-display:"IBM Plex Sans Arabic","Sora",system-ui,sans-serif;--f-body:"IBM Plex Sans Arabic","Sora",system-ui,sans-serif}
+[data-font="portfolio"] h1,[data-font="portfolio"] h2{font-weight:700;letter-spacing:-.02em;line-height:1.15}
+[data-font="portfolio"] h3,[data-font="portfolio"] .sticker,[data-font="portfolio"] .track span,[data-font="portfolio"] .hero .sub,[data-font="portfolio"] .sk-sub{font-weight:700}
+[data-font="portfolio"] .hero h1{font-family:"Sora",system-ui,sans-serif;font-weight:800;letter-spacing:-.04em;font-size:clamp(54px,15.5vw,120px)}
+[data-font="portfolio"] .hero h1 span{padding:10px 18px 8px}
+.hero .wrap>div{min-width:0}
+[data-font="portfolio"] .step .n,[data-font="portfolio"] .curr li::before{font-weight:700}
+</style>
+
+<script>
+/* =================================================================
+   TRACKING: GoatCounter code, e.g. "jameelai" -> https://jameelai.goatcounter.com
+   Leave empty = tracking off.
+   DM links: freebie link gets ?from=dm-v1 / dm-v2 / dm-v3 / dm-feed.
+   Only "from" is kept in the counted path (Instagram's fbclid etc. dropped).
+   Local test: open with ?gctest=1 on localhost to count (off by default).
+   ================================================================= */
+const TRACKING = { goatcounter: "jameelai" };
+const FROM = (new URLSearchParams(location.search).get("from") || "").toLowerCase().replace(/[^a-z0-9-]/g, "").slice(0, 60);
+if (TRACKING.goatcounter) {
+  window.goatcounter = {
+    path: () => location.pathname + (FROM ? "?from=" + FROM : ""),
+    allow_local: new URLSearchParams(location.search).has("gctest")
+  };
+  const s = document.createElement("script");
+  s.async = true;
+  s.src = "//gc.zgo.at/count.js";
+  s.dataset.goatcounter = "https://" + TRACKING.goatcounter + ".goatcounter.com/count";
+  document.head.appendChild(s);
+}
+</script>
+</head>
+<body>
+
+<!-- ===================== HEADER ===================== -->
+<header class="top">
+  <div class="wrap">
+    <a class="handle" href="https://www.instagram.com/jameel.archives/" target="_blank" rel="noopener" data-track="out-instagram"><i>J</i><span>@jameel.archives</span></a>
+    <a class="join js-skool" href="https://www.skool.com/jameel-ai-2993/about" target="_blank" rel="noopener" data-track="skool-header">انضم لـ Jameel Ai</a>
+  </div>
+</header>
+
+<main>
+<!-- ===================== HERO ===================== -->
+<section class="hero" aria-labelledby="h-title">
+  <div class="wrap">
+    <div>
+      <span class="sticker">من Jameel Ai</span>
+      <h1 id="h-title"><span id="f-name">Lemo-Opuscar</span></h1>
+      <div class="badges" id="f-badges"></div>
+      <p class="sub" id="f-tagline"></p>
+      <div class="ctas">
+        <a class="btn btn-ink" id="f-cta" href="https://github.com/lemomo-ai/lemo-opuscar" target="_blank" rel="noopener" data-track="out-download"></a>
+        <a class="sk-btn pulse js-skool" href="https://www.skool.com/jameel-ai-2993/about" target="_blank" rel="noopener" data-track="skool-hero"><span>تعلّم تبني بالـ AI معاي<small>مجتمع Jameel Ai على Skool</small></span><span class="ar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span></a>
+      </div>
+      <noscript><p style="margin-top:16px"><a href="https://github.com/lemomo-ai/lemo-opuscar">github.com/lemomo-ai/lemo-opuscar</a></p></noscript>
+    </div>
+    <div class="art" id="f-art"></div>
+  </div>
+</section>
+
+<!-- ===================== SKOOL TICKER (only one) ===================== -->
+<a class="marquee js-skool" href="https://www.skool.com/jameel-ai-2993/about" target="_blank" rel="noopener" data-track="skool-ticker" aria-label="انضم لمجتمع Jameel Ai على Skool">
+  <div class="track" id="mq"></div>
+</a>
+
+<!-- ===================== ABOUT ===================== -->
+<section id="about">
+  <div class="wrap">
+    <span class="label">شنو هو؟</span>
+    <h2 id="f-about-title"></h2>
+    <p class="big" id="f-about-text"></p>
+    <ol class="flow" id="f-flow"></ol>
+    <p class="oss" id="f-oss"></p>
+    <a class="nudge js-skool" data-nudge="about" data-track="skool-after-about" href="https://www.skool.com/jameel-ai-2993/about" target="_blank" rel="noopener"></a>
+  </div>
+</section>
+
+<!-- ===================== INSTALL ===================== -->
+<section id="install" style="padding-top:0">
+  <div class="wrap">
+    <span class="label">التنزيل</span>
+    <h2 id="f-steps-title"></h2>
+    <div class="prog" aria-live="polite">
+      <div class="prog-label"><span>اضغط الخطوة لما تخلصها</span><span id="prog-n">0 من 4</span></div>
+      <div class="bar" role="progressbar" aria-label="تقدّم خطوات التنزيل" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="bar"><i id="bar-i"></i></div>
+    </div>
+    <ol class="steps" id="f-steps"></ol>
+    <p class="done-msg" id="done-msg"></p>
+    <a class="nudge js-skool" data-nudge="install" data-track="skool-after-install" href="https://www.skool.com/jameel-ai-2993/about" target="_blank" rel="noopener"></a>
+  </div>
+</section>
+
+<!-- ===================== FEATURES ===================== -->
+<section id="features" class="dark">
+  <div class="wrap">
+    <h2 id="f-feat-title"></h2>
+    <div class="feats" id="f-feats"></div>
+    <a class="nudge js-skool" data-nudge="features" data-track="skool-after-features" href="https://www.skool.com/jameel-ai-2993/about" target="_blank" rel="noopener"></a>
+  </div>
+</section>
+
+<!-- ===================== WARNING ===================== -->
+<section id="warning">
+  <div class="wrap">
+    <div class="card warn" id="warn" role="note"></div>
+    <a class="nudge js-skool" data-nudge="warning" data-track="skool-after-warning" href="https://www.skool.com/jameel-ai-2993/about" target="_blank" rel="noopener"></a>
+  </div>
+</section>
+
+<!-- ===================== SKOOL MID-PAGE BREAK ===================== -->
+<section class="mid" aria-label="عن مجتمع Jameel Ai">
+  <div class="wrap">
+    <span class="sticker">وقفة سريعة</span>
+    <h2>عجبتك؟ تخيّل تبني وحدة مثلها لشغلك.</h2>
+    <p>هذي أداة وحدة من آلاف. في Jameel Ai أعلمك بالعربي ومن الصفر شلون تبني أدواتك وأنظمتك بنفسك بـ Claude Code و AI agents.</p>
+    <a class="sk-btn js-skool" href="https://www.skool.com/jameel-ai-2993/about" target="_blank" rel="noopener" data-track="skool-mid"><span>شوف شنو داخل Jameel Ai</span><span class="ar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span></a>
+  </div>
+</section>
+
+<!-- ===================== LINKS (video + links merged) ===================== -->
+<section id="links">
+  <div class="wrap">
+    <span class="label">الروابط</span>
+    <h2>كل شي بمكان واحد</h2>
+    <div class="card links" id="f-links"></div>
+    <a class="nudge js-skool" data-nudge="links" data-track="skool-after-links" href="https://www.skool.com/jameel-ai-2993/about" target="_blank" rel="noopener"></a>
+  </div>
+</section>
+
+<!-- ===================== SKOOL OFFER (shared block for every freebie) ===================== -->
+<section class="skool" id="skool" aria-labelledby="sk-title">
+  <div class="wrap sk-grid">
+    <div>
+      <span class="sticker">مجتمع Jameel Ai على Skool</span>
+      <h2 id="sk-title">لا تجمع أدوات.<br>تعلّم تبنيها.</h2>
+      <p class="big">كل أسبوع تطلع أداة AI جديدة. اللي يفرق مو الأداة، إنك تعرف تبني فيها شي يخدم شغلك. في Jameel Ai أعلمك Claude Code و AI agents بالعربي، من الصفر، خطوة بخطوة.</p>
+      <ul class="fit">
+        <li>ما عندك أي خبرة برمجة؟ عادي، نبدأ من أول خطوة.</li>
+        <li>عندك بزنس وتبي أنظمة تختصر عليك الشغل اليومي.</li>
+        <li>تسوي محتوى وتبي ماكينة تساعدك بالأفكار والمونتاج والنشر.</li>
+      </ul>
+
+      <h3 class="sk-sub">شنو تاخذ؟</h3>
+      <div class="perks" id="sk-perks"></div>
+
+      <h3 class="sk-sub">شنو بتتعلم؟</h3>
+      <ol class="curr" id="sk-curr"></ol>
+
+      <p class="honest"><b>بصراحة:</b> ما أوعدك بأرقام ولا دخل. أوعدك بشرح واضح بالعربي، وخطوات تطبقها بنفسك، ومكالمة كل أسبوع.</p>
+      <div class="offer-cta on-dark"><a class="sk-btn js-skool" href="https://www.skool.com/jameel-ai-2993/about" target="_blank" rel="noopener" data-track="skool-offer"><span>ادخل Jameel Ai على Skool<small>تشوف كل شي داخل المجتمع قبل لا تقرر</small></span><span class="ar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span></a></div>
+    </div>
+
+    <!-- TEMPLATE: Jameel photo. Replace this block with <img src="jameel.jpg" alt="Jameel"> or a <video> of Jameel -->
+    <div class="photo has-img">
+      <img src="jameel.jpg" alt="Jameel" width="800" height="800" loading="lazy">
+      <span class="sticker">هذا أنا، Jameel</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FINAL CTA ===================== -->
+<section class="final" id="final">
+  <div class="wrap">
+    <h2>الأداة صارت عندك.<br><span>الحين ابنِ أدواتك.</span></h2>
+    <p>Claude Code و AI agents بالعربي ومن الصفر، مع كورس مرتب ومكالمة live كل أسبوع.</p>
+    <a class="sk-btn pulse js-skool" href="https://www.skool.com/jameel-ai-2993/about" target="_blank" rel="noopener" data-track="skool-final"><span>انضم لـ Jameel Ai على Skool</span><span class="ar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span></a>
+    <button class="copy-page" type="button" id="copy-page">انسخ رابط هالصفحة وطرّشه لربعك</button>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p id="f-foot"></p>
+    <p style="margin-top:8px"><a class="js-skool" href="https://www.skool.com/jameel-ai-2993/about" target="_blank" rel="noopener" data-track="skool-footer">انضم لـ Jameel Ai على Skool</a> · <a href="https://www.instagram.com/jameel.archives/" target="_blank" rel="noopener" data-track="out-instagram-footer" dir="ltr">@jameel.archives</a></p>
+  </div>
+</footer>
+
+<!-- ===================== STICKY JOIN BAR (always on, hides over the final CTA) ===================== -->
+<a class="sticky js-skool" id="sticky" href="https://www.skool.com/jameel-ai-2993/about" target="_blank" rel="noopener" data-track="skool-sticky">
+  <span class="tx">تعلّم Claude Code بالعربي، من الصفر</span>
+  <span class="go">انضم</span>
+</a>
+
+<script>
+/* =================================================================
+   FREEBIE CONTENT: the only part to swap for a new freebie.
+   Icon keys come from ICONS below. Links open in a new tab.
+   ================================================================= */
+const FREEBIE = {
+  "slug": "lemo-opuscar",
+  "name": "Lemo-Opuscar",
+  "tagline": "فيديو أنيميشن كامل بالكود، بـ Claude Code",
+  "badges": [
+    "ببلاش",
+    "open source",
+    "99 ستايل"
+  ],
+  "cta": {
+    "label": "خذ Lemo-Opuscar من GitHub",
+    "url": "https://github.com/lemomo-ai/lemo-opuscar"
+  },
+  "about": {
+    "title": "تختار ستايل، وتكتب فكرتك، و Claude يسوي الفيلم",
+    "text": "skill تعلّم Claude Code يسوي أفلام قصيرة بـ 99 ستايل: وايت بورد، كرتون، ألوان مائية، وثائقي وغيرهم. كل شي ينرسم بالكود، بدون أي موديل فيديو:",
+    "flow": [
+      "يكتب القصة",
+      "يسوي التعليق الصوتي والـ storyboard",
+      "يحط الموسيقى والمؤثرات",
+      "يطلّع الفيديو فريم فريم بالكود"
+    ],
+    "oss": "ببلاش و open source (الكود MIT)، وكله على <a href=\"https://github.com/lemomo-ai/lemo-opuscar\" target=\"_blank\" rel=\"noopener\" data-track=\"out-github-about\">GitHub<\/a>."
+  },
+  "stepsTitle": "5 خطوات وتبدأ",
+  "steps": [
+    {
+      "t": "ثبّت Node و ffmpeg و Python",
+      "d": "Node 20+ و ffmpeg 7+ و Python 3.11+ (أو <a href=\"https://docs.astral.sh/uv/\" target=\"_blank\" rel=\"noopener\" dir=\"ltr\" data-track=\"out-uv-step\">uv<\/a>)، والباقي الـ agent يثبته"
+    },
+    {
+      "t": "أضف الـ marketplace",
+      "d": "في الترمنال: <span dir=\"ltr\">claude plugin marketplace add lemomo-ai/lemo-opuscar<\/span>"
+    },
+    {
+      "t": "ثبّت الـ skill",
+      "d": "<span dir=\"ltr\">claude plugin install lemo-opuscar@lemolab<\/span>"
+    },
+    {
+      "t": "اختار ستايل من المعرض",
+      "d": "<a href=\"https://lemomo-ai.github.io/lemo-opuscar/\" target=\"_blank\" rel=\"noopener\" dir=\"ltr\" data-track=\"out-gallery-step\">lemomo-ai.github.io/lemo-opuscar<\/a>"
+    },
+    {
+      "t": "افتح Claude Code واطلب فيلمك",
+      "d": "مثلاً: Make a film in the watercolor style about my coffee shop. أو اكتب /lemo-opuscar:lemo-opuscar بس وهو يسألك"
+    }
+  ],
+  "doneMsg": "كفو! Claude Code صار يسوي أفلام أنيميشن.",
+  "featTitle": "شنو يقدر يسوي؟",
+  "features": [
+    {
+      "i": "layers",
+      "t": "99 ستايل",
+      "d": "في 15 قسم، كل ستايل له فيلم تجربة."
+    },
+    {
+      "i": "type",
+      "t": "من جملة وحدة",
+      "d": "اكتب الستايل والفكرة، وهو يكمل."
+    },
+    {
+      "i": "chat",
+      "t": "تعليق صوتي",
+      "d": "صوت narrator بالـ TTS، أو صوتك انت."
+    },
+    {
+      "i": "play",
+      "t": "موسيقى ومؤثرات",
+      "d": "موسيقى أصلية من مكتبات samples ببلاش."
+    },
+    {
+      "i": "film",
+      "t": "Storyboard أول",
+      "d": "إذا تبي، يوريك اللقطات قبل الفيلم."
+    },
+    {
+      "i": "brush",
+      "t": "ستايل خاص فيك",
+      "d": "ألوان البراند واللوقو، أو ستايل من الصفر."
+    },
+    {
+      "i": "camera",
+      "t": "صورك وموسيقتك",
+      "d": "تقدر تعطيه مواد من عندك."
+    }
+  ],
+  "warning": {
+    "title": "انتبه قبل لا تبدأ",
+    "text": "الـ skill ببلاش، بس يبيله Claude Code (يبيله اشتراك)، والفيلم الواحد ياخذ تقريباً 30 إلى 60 دقيقة ويصرف tokens وايد. ثلاث ستايلات بس (Manga Panels و Text Flash Cuts و Comic History Cartoon) تبي أداة صور من عندك مثل Codex CLI. الأفلام اللي تسويها مالتك حتى للشغل التجاري، بس ملفات الستايلات والشروحات رخصتها CC BY-NC 4.0: لا تبيعها ولا تحطها في منتج تجاري بدون رخصة منهم."
+  },
+  "links": [
+    {
+      "i": "github",
+      "t": "الكود على GitHub",
+      "url": "https://github.com/lemomo-ai/lemo-opuscar",
+      "track": "out-github"
+    },
+    {
+      "i": "film",
+      "t": "معرض الستايلات (Gallery)",
+      "url": "https://lemomo-ai.github.io/lemo-opuscar/",
+      "track": "out-gallery"
+    },
+    {
+      "i": "book",
+      "t": "قائمة كل الستايلات",
+      "url": "https://github.com/lemomo-ai/lemo-opuscar/blob/main/styles/README.md",
+      "track": "out-styles"
+    },
+    {
+      "i": "download",
+      "t": "تنزيل ffmpeg",
+      "url": "https://ffmpeg.org/download.html",
+      "track": "out-ffmpeg"
+    }
+  ],
+  "nudges": {
+    "about": [
+      "تبي تبني أدواتك الخاصة بدال ما تستخدم الجاهز بس؟",
+      "تعلّمها في Jameel Ai"
+    ],
+    "install": [
+      "تبي تفهم شلون تركّب skills في Claude Code؟",
+      "ابدأ من الصفر في Jameel Ai"
+    ],
+    "features": [
+      "99 ستايل في skill وحدة. تبي تبني skills حقك؟",
+      "أعلمك خطوة بخطوة"
+    ],
+    "warning": [
+      "الأدوات تتغير كل شوي. اللي يبقى إنك تعرف تبني بنفسك.",
+      "تعلّم Claude Code بالعربي"
+    ],
+    "links": [
+      "خلصت من الروابط؟ الخطوة الجاية:",
+      "انضم لـ Jameel Ai على Skool"
+    ]
+  },
+  "footer": "Lemo-Opuscar مشروع open source من Lemomo (LemoLab) على GitHub. هالصفحة دليل مجاني يشرح لك شلون تبدأ فيه.",
+  "art": "generic"
+};
+
+/* =================================================================
+   SKOOL BLOCK: shared by every freebie (change once, applies to all)
+   ================================================================= */
+const SKOOL = {
+  url: "https://www.skool.com/jameel-ai-2993/about",
+  ticker: ["انضم لـ Jameel Ai على Skool", "تعلّم Claude Code من الصفر", "بالعربي", "AI agents خطوة بخطوة", "مكالمة live كل أسبوع"],
+  perks: [
+    { i: "book", t: "كورس مرتب من الصفر" },
+    { i: "call", t: "مكالمة live كل أسبوع" },
+    { i: "file", t: "ملف شرح مع كل درس" },
+    { i: "chat", t: "مجتمع عربي تسأل فيه" }
+  ],
+  curriculum: [
+    { t: "البداية من الصفر", d: "Claude Code وكل الأدوات، الـ plans، الـ memory، GitHub backups و CLAUDE.md." },
+    { t: "أول تحدي", d: "موقع live وأول skill لك." },
+    { t: "Master skills", d: "skills و hooks و MCP و subagents." },
+    { t: "الـ Memory ومساعدك الخاص", d: "AI assistant خاص فيك." },
+    { t: "ماكينة المحتوى والمونتاج", d: "" },
+    { t: "Build anything", d: "" },
+    { t: "التصميم", d: "" },
+    { t: "حوّل هذا لفلوس", d: "" }
+  ]
+};
+
+/* ================= ICONS (24x24 stroke) ================= */
+const P = d => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+const ICONS = {
+  type: P('<path d="M4 7V5h16v2M12 5v14M9 19h6"/>'),
+  wand: P('<path d="M4 20 15 9M14 4v2M18 6l-1.5 1.5M20 10h-2"/><path d="m13 7 4 4"/>'),
+  brush: P('<path d="M18 3 9 12l3 3 9-9a2.1 2.1 0 0 0-3-3zM9 12c-3 0-5 2-5 5 0 1-.5 2-2 3 4 0 7-1 7-4"/>'),
+  layers: P('<path d="m12 3 9 5-9 5-9-5 9-5z"/><path d="m3 13 9 5 9-5"/>'),
+  cube: P('<path d="m12 2 9 5v10l-9 5-9-5V7l9-5z"/><path d="m3 7 9 5 9-5M12 12v10"/>'),
+  rotate: P('<path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/>'),
+  camera: P('<rect x="2" y="7" width="14" height="11" rx="2"/><path d="m16 11 6-3v9l-6-3"/>'),
+  film: P('<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 4v16M17 4v16M3 9h4M3 15h4M17 9h4M17 15h4"/>'),
+  download: P('<path d="M12 3v12M7 10l5 5 5-5M4 21h16"/>'),
+  github: P('<path d="M9 19c-4 1.5-4-2-6-2.5M15 22v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12 12 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V22"/>'),
+  tag: P('<path d="M3 12V3h9l9 9-9 9-9-9z"/><circle cx="8" cy="8" r="1.5"/>'),
+  play: P('<path d="M7 4v16l13-8z"/>'),
+  warn: P('<path d="M12 3 2 20h20L12 3z"/><path d="M12 10v4M12 17.5v.5"/>'),
+  book: P('<path d="M4 4h6a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H4zM20 4h-5a2 2 0 0 0-2 2"/><path d="M20 4v14h-6"/>'),
+  call: P('<rect x="2" y="6" width="14" height="12" rx="2"/><path d="m16 10 6-3v10l-6-3"/>'),
+  file: P('<path d="M14 3H6v18h12V7l-4-4z"/><path d="M14 3v4h4M9 13h6M9 17h4"/>'),
+  chat: P('<path d="M21 12a8 8 0 0 1-11.6 7.1L3 21l1.9-6.4A8 8 0 1 1 21 12z"/>'),
+  check: P('<path d="m5 12 5 5 9-10"/>'),
+  arrow: P('<path d="M19 12H5M11 6l-6 6 6 6"/>')
+};
+
+/* ================= HERO ART (coloured SVG, no images) ================= */
+const ART = {
+  generic: `<div class="card"><svg viewBox="0 0 320 230" role="img" aria-label="رسمة لبرنامج على الكمبيوتر">
+  <rect width="320" height="230" style="fill:var(--white)"/>
+  <rect width="320" height="30" style="fill:var(--ink)"/>
+  <circle cx="18" cy="15" r="5" style="fill:var(--pink)"/><circle cx="34" cy="15" r="5" style="fill:var(--sun)"/><circle cx="50" cy="15" r="5" style="fill:var(--lime)"/>
+  <rect x="236" y="8" width="72" height="14" rx="7" style="fill:var(--lime)"/><text x="272" y="19" font-family="Sora,sans-serif" font-size="9" font-weight="900" text-anchor="middle" style="fill:var(--ink)">RUN</text>
+  <rect x="20" y="46" width="88" height="166" rx="10" style="fill:color-mix(in srgb,var(--sky) 35%,#fff);stroke:var(--ink)" stroke-width="2.5"/>
+  <g style="fill:var(--ink)" opacity=".35"><rect x="32" y="62" width="60" height="8" rx="4"/><rect x="32" y="80" width="46" height="8" rx="4"/><rect x="32" y="98" width="54" height="8" rx="4"/><rect x="32" y="116" width="38" height="8" rx="4"/></g>
+  <rect x="122" y="46" width="178" height="110" rx="10" style="fill:var(--ink)"/>
+  <g font-family="Sora,monospace" font-size="11" font-weight="700" direction="ltr" style="direction:ltr;unicode-bidi:isolate"><text x="138" y="72" style="fill:var(--lime)">$ install</text><text x="138" y="92" style="fill:var(--white)" opacity=".8">ready</text><text x="138" y="112" style="fill:var(--sky)">&gt; start</text></g>
+  <rect x="138" y="124" width="8" height="14" class="float" style="fill:var(--lime)"/>
+  <g class="float2"><rect x="122" y="170" width="84" height="42" rx="10" style="fill:var(--pink);stroke:var(--ink)" stroke-width="2.5"/><path d="m150 191 8 8 16-16" fill="none" style="stroke:var(--ink)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g class="float"><rect x="216" y="170" width="84" height="42" rx="10" style="fill:var(--sun);stroke:var(--ink)" stroke-width="2.5"/><circle cx="258" cy="191" r="9" fill="none" style="stroke:var(--ink)" stroke-width="3"/></g>
+  </svg></div><span class="tag t1">Claude Code</span><span class="tag t2">99 styles</span>`,
+  scene3d: `<div class="card"><svg viewBox="0 0 320 230" role="img" aria-label="رسمة لبرنامج فيه مشهد 3D: شخصية ومجسمات وكاميرا">
+  <rect width="320" height="230" style="fill:var(--white)"/>
+  <rect width="320" height="30" style="fill:var(--ink)"/>
+  <circle cx="18" cy="15" r="5" style="fill:var(--pink)"/><circle cx="34" cy="15" r="5" style="fill:var(--sun)"/><circle cx="50" cy="15" r="5" style="fill:var(--lime)"/>
+  <rect x="236" y="8" width="72" height="14" rx="7" style="fill:var(--lime)"/><text x="272" y="19" font-family="Sora,sans-serif" font-size="9" font-weight="900" text-anchor="middle" style="fill:var(--ink)">GENERATE</text>
+  <path d="M30 214h260l-50-84H80z" style="fill:color-mix(in srgb,var(--lime) 30%,#fff);stroke:var(--ink)" stroke-width="2.5"/>
+  <g style="stroke:var(--ink)" stroke-opacity=".25" stroke-width="1.4"><path d="M110 130 80 214M140 130l-20 84M170 130v84M200 130l20 84M230 130l30 84M68 150h184M55 172h210M42 194h236"/></g>
+  <g class="float"><path d="m222 120 26 14v28l-26 14-26-14v-28z" style="fill:var(--sky);stroke:var(--ink)" stroke-width="2.5"/><path d="m196 134 26 14 26-14M222 148v28" fill="none" style="stroke:var(--ink)" stroke-width="2.5"/></g>
+  <g class="float2"><circle cx="96" cy="160" r="20" style="fill:var(--pink);stroke:var(--ink)" stroke-width="2.5"/><circle cx="89" cy="153" r="5" style="fill:var(--white)" opacity=".7"/></g>
+  <ellipse cx="160" cy="196" rx="22" ry="5" style="fill:var(--ink)" opacity=".18"/>
+  <g style="stroke:var(--ink)" stroke-width="4" stroke-linecap="round" fill="none"><path d="M160 152v26M160 178l-10 16M160 178l10 16M160 160l-14-10M160 160l16 6"/></g>
+  <circle cx="160" cy="140" r="11" style="fill:var(--sun);stroke:var(--ink)" stroke-width="2.5"/>
+  <g style="stroke:var(--violet)" stroke-width="2" stroke-dasharray="5 5"><path d="M66 74 148 136M66 74l106 66"/></g>
+  <g class="float"><rect x="34" y="54" width="34" height="24" rx="5" style="fill:var(--violet);stroke:var(--ink)" stroke-width="2.5"/><path d="m68 60 12-6v24l-12-6z" style="fill:var(--violet);stroke:var(--ink)" stroke-width="2.5"/><circle cx="51" cy="66" r="6" style="fill:var(--white);stroke:var(--ink)" stroke-width="2"/></g>
+  </svg></div>
+  <span class="tag t1">camera</span><span class="tag t2">3D scene</span>`
+};
+
+/* ================= RENDER ================= */
+const $ = id => document.getElementById(id);
+const F = FREEBIE;
+document.title = `${F.name}: ${F.tagline} | Jameel Ai`;
+$("f-name").textContent = F.name;
+$("f-tagline").textContent = F.tagline;
+$("f-badges").innerHTML = (F.badges || []).map(b => `<span class="badge">${b}</span>`).join("");
+$("f-cta").innerHTML = ICONS.download + `<span>${F.cta.label}</span>`;
+$("f-cta").href = F.cta.url;
+$("f-art").innerHTML = ART[F.art] || "";
+if (!ART[F.art]) $("f-art").remove();
+$("f-about-title").textContent = F.about.title;
+$("f-about-text").textContent = F.about.text;
+$("f-flow").innerHTML = F.about.flow.map(x => `<li>${x}</li>`).join("");
+$("f-oss").innerHTML = F.about.oss;
+$("f-steps-title").textContent = F.stepsTitle;
+$("f-steps").innerHTML = F.steps.map((s, i) =>
+  `<li><div class="card step" role="button" tabindex="0" aria-pressed="false" data-i="${i}">
+     <span class="n">${i + 1}</span><span class="tx"><b>${s.t}</b>${s.d ? `<small>${s.d}</small>` : ""}</span><span class="ck">${ICONS.check}</span>
+   </div></li>`).join("");
+$("f-feat-title").textContent = F.featTitle;
+$("f-feats").innerHTML = F.features.map(f =>
+  `<div class="feat" tabindex="0"><span class="ic">${ICONS[f.i] || ""}</span><h3>${f.t}</h3><p>${f.d}</p></div>`).join("");
+$("warn").innerHTML = `<span class="ic">${ICONS.warn}</span><div><h3>${F.warning.title}</h3><p>${F.warning.text}</p></div>`;
+$("f-links").innerHTML = F.links.map(l =>
+  `<div class="lnk"><span class="ic">${ICONS[l.i] || ""}</span>
+     <div class="tx"><a href="${l.url}" target="_blank" rel="noopener" data-track="${l.track}">${l.t}</a><small>${l.url.replace(/^https?:\/\/(www\.)?/, "")}</small></div>
+     <button class="copy" type="button" data-url="${l.url}" aria-label="انسخ رابط ${l.t}">انسخ</button></div>`).join("");
+document.querySelectorAll("[data-nudge]").forEach(a => {
+  const n = F.nudges && F.nudges[a.dataset.nudge];
+  if (!n) { a.remove(); return; }
+  a.innerHTML = `<span>${n[0]} <b>${n[1]}</b></span><span class="ar">${ICONS.arrow}</span>`;
+});
+$("f-foot").textContent = F.footer;
+
+/* Skool block */
+const tick = SKOOL.ticker.map(t => `<span>${t}</span>`).join("");
+$("mq").innerHTML = tick + SKOOL.ticker.map(t => `<span aria-hidden="true">${t}</span>`).join("");
+$("sk-perks").innerHTML = SKOOL.perks.map(p => `<div class="perk"><span class="ic">${ICONS[p.i]}</span><b>${p.t}</b></div>`).join("");
+$("sk-curr").innerHTML = SKOOL.curriculum.map(c => `<li><div><b>${c.t}</b>${c.d ? `<small>${c.d}</small>` : ""}</div></li>`).join("");
+document.querySelectorAll(".js-skool").forEach(a => a.href = SKOOL.url);
+document.querySelector('meta[name="theme-color"]').content = getComputedStyle(document.documentElement).getPropertyValue("--lime").trim();
+
+/* ================= CLICK TRACKING (never blocks navigation) ================= */
+document.addEventListener("click", e => {
+  const el = e.target.closest("[data-track]");
+  if (!el) return;
+  const name = el.dataset.track;
+  try {
+    if (window.goatcounter && typeof window.goatcounter.count === "function") {
+      window.goatcounter.count({ path: F.slug + "/" + name + (FROM ? "?from=" + FROM : ""), title: name, event: true });
+    }
+  } catch (_) {}
+});
+
+/* ================= INTERACTIONS ================= */
+const pop = el => { el.classList.remove("pop"); void el.offsetWidth; el.classList.add("pop"); };
+document.addEventListener("animationend", e => { if (e.animationName === "pop") e.target.classList.remove("pop"); });
+
+/* steps + progress (remembered per freebie) */
+const KEY = "freebie-steps-" + F.slug;
+let done = [];
+try { done = JSON.parse(localStorage.getItem(KEY)) || []; } catch (e) {}
+const stepEls = [...document.querySelectorAll(".step")];
+function paint() {
+  stepEls.forEach((el, i) => el.setAttribute("aria-pressed", done.includes(i)));
+  const n = done.length, tot = stepEls.length, pct = Math.round(n / tot * 100);
+  $("bar-i").style.width = pct + "%";
+  $("bar").setAttribute("aria-valuenow", pct);
+  $("prog-n").textContent = `${n} من ${tot}`;
+  $("done-msg").textContent = F.doneMsg;
+  $("done-msg").classList.toggle("show", n === tot);
+}
+function toggle(el) {
+  const i = +el.dataset.i;
+  done = done.includes(i) ? done.filter(x => x !== i) : [...done, i];
+  try { localStorage.setItem(KEY, JSON.stringify(done)); } catch (e) {}
+  pop(el); paint();
+}
+stepEls.forEach(el => {
+  el.addEventListener("click", e => { if (!e.target.closest("a")) toggle(el); });
+  el.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggle(el); } });
+});
+paint();
+document.querySelectorAll(".feat").forEach(el => {
+  el.addEventListener("click", () => pop(el));
+  el.addEventListener("keydown", e => { if (e.key === "Enter") pop(el); });
+});
+
+/* copy buttons */
+async function copyText(t) {
+  try { await navigator.clipboard.writeText(t); return true; }
+  catch (e) {
+    const ta = document.createElement("textarea"); ta.value = t; ta.style.position = "fixed"; ta.style.opacity = "0";
+    document.body.appendChild(ta); ta.select(); let ok = false;
+    try { ok = document.execCommand("copy"); } catch (_) {}
+    ta.remove(); return ok;
+  }
+}
+document.querySelectorAll(".copy").forEach(b => b.addEventListener("click", async () => {
+  const ok = await copyText(b.dataset.url);
+  b.textContent = ok ? "تم!" : "ما زبط";
+  b.classList.toggle("ok", ok); pop(b);
+  setTimeout(() => { b.textContent = "انسخ"; b.classList.remove("ok"); }, 1600);
+}));
+$("copy-page").addEventListener("click", async e => {
+  const b = e.currentTarget, old = b.textContent;
+  const ok = await copyText(location.href.split("#")[0]);
+  b.textContent = ok ? "تم نسخ الرابط. طرّشه!" : "ما زبط النسخ";
+  setTimeout(() => b.textContent = old, 1800);
+});
+
+/* sticky join bar: visible from the first screen, hidden only while the final CTA is on screen */
+const sticky = $("sticky");
+if ("IntersectionObserver" in window) {
+  new IntersectionObserver(es => {
+    const hide = es[0].isIntersecting;
+    sticky.classList.toggle("off", hide);
+    sticky.setAttribute("aria-hidden", hide);
+    sticky.tabIndex = hide ? -1 : 0;
+  }).observe($("final"));
+}
+</script>
+</body>
+</html>
