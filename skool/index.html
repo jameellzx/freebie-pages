@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Jameel Ai على Skool</title>
+<!-- No-JS fallback: forward after 2 s even if scripts are off. -->
+<meta http-equiv="refresh" content="2;url=https://www.skool.com/jameel-ai-2993">
+<style>
+  html,body{margin:0;height:100%;background:#0b0b0b;color:#d4ff3a;font:700 18px/1.5 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
+  body{display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;box-sizing:border-box}
+  a{color:#d4ff3a}
+</style>
+<script>
+/* =================================================================
+   COUNTED SKOOL REDIRECT
+   DM Skool link: /skool/?from=<slug>-dm-<version>  e.g. artcraft-dm-v1
+   Sends one GoatCounter event "skool-dm/<from>" (beacon), then forwards.
+   Never waits more than ~600 ms. Local test: add &gctest=1.
+   ================================================================= */
+const SKOOL_URL = "https://www.skool.com/jameel-ai-2993";
+const GC_CODE = "jameelai";
+const q = new URLSearchParams(location.search);
+const FROM = (q.get("from") || "").toLowerCase().replace(/[^a-z0-9-]/g, "").slice(0, 60) || "unknown";
+
+let gone = false;
+function go() { if (gone) return; gone = true; location.replace(SKOOL_URL); }
+
+/* Send the hit straight to GoatCounter (same fields count.js sends), no script to load. */
+try {
+  const local = /(localhost$|^127\.|^10\.|^192\.168\.|^0\.0\.0\.0$)/.test(location.hostname) || location.protocol === "file:";
+  if (!local || q.has("gctest")) {
+    const data = {
+      p: "skool-dm/" + FROM, t: "Skool link in DM", e: "true",
+      r: document.referrer || "", s: String(screen.width),
+      b: navigator.webdriver ? "153" : "0", q: location.search,
+      rnd: Math.random().toString(36).slice(2, 7)
+    };
+    const url = "https://" + GC_CODE + ".goatcounter.com/count?" + Object.keys(data).filter(k => data[k] !== "").map(k => encodeURIComponent(k) + "=" + encodeURIComponent(data[k])).join("&");
+    if (navigator.sendBeacon && navigator.sendBeacon(url)) {
+      setTimeout(go, 50);   // beacon is queued and survives the page change
+    } else {
+      const img = new Image();
+      img.onload = img.onerror = go;
+      img.src = url;
+    }
+  } else {
+    go();
+  }
+} catch (_) { go(); }
+setTimeout(go, 600);      // hard cap: nobody waits longer
+</script>
+</head>
+<body>
+  <p>لحظة، ندخلك Jameel Ai على Skool...<br>
+  <a href="https://www.skool.com/jameel-ai-2993">إذا ما انتقلت، اضغط هني</a></p>
+</body>
+</html>
