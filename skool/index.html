@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>Jameel Ai على Skool</title>
 <!-- No-JS fallback: forward after 2 s even if scripts are off. -->
-<meta http-equiv="refresh" content="2;url=https://www.skool.com/jameel-ai-2993">
+<meta http-equiv="refresh" content="2;url=https://www.skool.com/jameel-ai-2993/about">
 <style>
   html,body{margin:0;height:100%;background:#0b0b0b;color:#d4ff3a;font:700 18px/1.5 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
   body{display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;box-sizing:border-box}
@@ -19,7 +19,7 @@
    Sends one GoatCounter event "skool-dm/<from>" (beacon), then forwards.
    Never waits more than ~600 ms. Local test: add &gctest=1.
    ================================================================= */
-const SKOOL_URL = "https://www.skool.com/jameel-ai-2993";
+const SKOOL_URL = "https://www.skool.com/jameel-ai-2993/about";
 const GC_CODE = "jameelai";
 const q = new URLSearchParams(location.search);
 const FROM = (q.get("from") || "").toLowerCase().replace(/[^a-z0-9-]/g, "").slice(0, 60) || "unknown";
@@ -54,6 +54,6 @@ setTimeout(go, 600);      // hard cap: nobody waits longer
 </head>
 <body>
   <p>لحظة، ندخلك Jameel Ai على Skool...<br>
-  <a href="https://www.skool.com/jameel-ai-2993">إذا ما انتقلت، اضغط هني</a></p>
+  <a href="https://www.skool.com/jameel-ai-2993/about">إذا ما انتقلت، اضغط هني</a></p>
 </body>
 </html>
