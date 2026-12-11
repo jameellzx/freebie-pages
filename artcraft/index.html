@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="ar" dir="rtl" data-palette="portfolio-blue" data-font="portfolio">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -10,8 +10,13 @@
 <meta property="og:description" content="دليل مجاني من Jameel Ai">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Rubik:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=Sora:wght@400;700;800&display=swap" rel="stylesheet">
 
+<script>
+/* palette preview: ?palette=matcha etc. (default = data-palette on <html>) */
+(function(){var p=new URLSearchParams(location.search).get("palette");if(p&&/^[a-z-]+$/.test(p))document.documentElement.dataset.palette=p;
+var fo=new URLSearchParams(location.search).get("font");if(fo==="portfolio")document.documentElement.dataset.font="portfolio";})();
+</script>
 <style>
 /* =========================================================
    THEME: swap these to re-skin every freebie page
@@ -38,6 +43,24 @@
   --skool-accent:var(--lime);
   --sticky-bg:var(--lime);
 }
+
+/* =========================================================
+   PALETTES: pick one in <html data-palette="...">.
+   Preview any with ?palette=name in the URL.
+   ========================================================= */
+/* premium set: 1 dark anchor + 1 metal accent + neutrals */
+/* portfolio set: same colors as jameellzx.github.io */
+[data-palette="portfolio"],[data-palette="portfolio-type"]{--lime:#BDB3A3;--ink:#0E141C;--paper:#F1EEE8;--pink:#314B6E;--sky:#C9D3DD;--sun:#DCD5C9;--violet:#607EA2;--muted:#4E5B6A}
+[data-palette="portfolio-blue"]{--lime:#8197AC;--ink:#0E141C;--paper:#F1EEE8;--pink:#314B6E;--sky:#C9D3DD;--sun:#DCD5C9;--violet:#607EA2;--muted:#4E5B6A}
+[data-palette="portfolio-type"]{--f-display:"IBM Plex Sans Arabic","Sora",system-ui,sans-serif;--f-body:"IBM Plex Sans Arabic","Sora",system-ui,sans-serif}
+[data-palette="portfolio-type"] h1,[data-palette="portfolio-type"] h2,[data-palette="portfolio-type"] h3,[data-palette="portfolio-type"] .sticker,[data-palette="portfolio-type"] .track span,[data-palette="portfolio-type"] .hero .sub,[data-palette="portfolio-type"] .sk-sub{font-weight:700;letter-spacing:-.01em}
+[data-palette="emerald"]{--lime:#E6D9B8;--ink:#0C3C2D;--paper:#FAF6EE;--pink:#9C7A2E;--sky:#DCE5DE;--sun:#EEE2C3;--violet:#2F6B55;--muted:#55605a}
+[data-palette="noir"]{--lime:#D8C08C;--ink:#0B0B0B;--paper:#F7F3EA;--pink:#8C6A2C;--sky:#E9E2D2;--sun:#EBDDB5;--violet:#5A4A2A;--muted:#5a564e}
+[data-palette="navy"]{--lime:#E4DAC6;--ink:#0E1B2C;--paper:#F8F6F1;--pink:#8E2C36;--sky:#D6DDE5;--sun:#ECE0C4;--violet:#3A5574;--muted:#4f5864}
+[data-palette="bordeaux"]{--lime:#EBD8C6;--ink:#2B0E13;--paper:#FBF7F2;--pink:#7A1F2B;--sky:#E8DBD4;--sun:#EFDDBB;--violet:#5C2A34;--muted:#64504f}
+[data-palette="teal"]{--lime:#A9D9D2;--ink:#0F2F2D;--paper:#FAF8F3;--pink:#0D7F79;--sky:#DAEEEA;--sun:#F0E5CB;--violet:#2E6B65;--muted:#4b5e5b}
+[data-palette="orange"]{--lime:#EE8E45;--ink:#2A1C13;--paper:#FBF6EE;--pink:#A84A18;--sky:#EBDFD1;--sun:#F4D9B2;--violet:#6B4A33;--muted:#5e5048}
+[data-palette="stone"]{--lime:#D8D1C1;--ink:#2A2925;--paper:#F4F1EA;--pink:#6E6858;--sky:#E5E1D7;--sun:#EAE0CA;--violet:#8A8170;--muted:#5d5a53}
 *{box-sizing:border-box;margin:0;padding:0}
 html{-webkit-text-size-adjust:100%}
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
@@ -140,7 +163,7 @@ section{padding:72px 0}
 .prog{margin:24px 0 20px}
 .prog-label{font-weight:900;font-size:15px;margin-bottom:6px;display:flex;justify-content:space-between}
 .bar{height:18px;border:var(--bw) solid var(--ink);border-radius:99px;background:var(--white);overflow:hidden}
-.bar i{display:block;height:100%;width:0;background:repeating-linear-gradient(-45deg,var(--lime) 0 10px,#b3ec15 10px 20px);border-left:var(--bw) solid var(--ink);transition:width .4s cubic-bezier(.3,1.4,.5,1)}
+.bar i{display:block;height:100%;width:0;background:repeating-linear-gradient(-45deg,var(--lime) 0 10px,color-mix(in srgb,var(--lime) 82%,#000) 10px 20px);border-left:var(--bw) solid var(--ink);transition:width .4s cubic-bezier(.3,1.4,.5,1)}
 .steps{list-style:none;display:grid;gap:14px}
 .step{width:100%;display:flex;gap:16px;align-items:center;padding:16px 18px;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:transform .12s,box-shadow .12s,background .2s}
 .step:active{transform:translate(-5px,5px);box-shadow:none}
@@ -210,7 +233,7 @@ section{padding:72px 0}
 .sk-grid{display:grid;gap:40px;align-items:start}
 .sk-sub{font-family:var(--f-display);font-size:28px;margin:40px 0 16px;color:var(--skool-accent)}
 .perks{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.perk{background:#1a1a1a;border:2px solid #3a3a3a;border-radius:16px;padding:16px 14px;transition:border-color .2s,transform .15s}
+.perk{background:color-mix(in srgb,var(--ink) 88%,#fff);border:2px solid color-mix(in srgb,var(--ink) 72%,#fff);border-radius:16px;padding:16px 14px;transition:border-color .2s,transform .15s}
 .perk:hover{border-color:var(--skool-accent);transform:translateY(-3px)}
 .perk .ic{width:40px;height:40px;border-radius:12px;background:var(--skool-accent);color:var(--ink);display:grid;place-items:center;margin-bottom:10px}
 .perk:nth-child(2) .ic{background:var(--sky)}.perk:nth-child(3) .ic{background:var(--sun)}.perk:nth-child(4) .ic{background:var(--pink);color:var(--white)}
@@ -225,7 +248,7 @@ section{padding:72px 0}
 .honest b{color:var(--white)}
 /* TEMPLATE: Jameel photo placeholder style */
 .photo{aspect-ratio:4/5;max-width:340px;width:100%;margin-inline:auto;border:var(--bw) solid var(--white);border-radius:var(--r);box-shadow:-6px 6px 0 var(--skool-accent);
-  background:repeating-linear-gradient(45deg,#1c1c1c 0 14px,#242424 14px 28px);display:grid;place-items:center;text-align:center;color:#9a9a9a;font-weight:700;font-size:14px;position:relative;transform:rotate(-2deg)}
+  background:repeating-linear-gradient(45deg,color-mix(in srgb,var(--ink) 90%,#fff) 0 14px,color-mix(in srgb,var(--ink) 84%,#fff) 14px 28px);display:grid;place-items:center;text-align:center;color:#9a9a9a;font-weight:700;font-size:14px;position:relative;transform:rotate(-2deg)}
 .photo svg{width:60px;height:60px;margin:0 auto 8px;opacity:.55}
 .photo .sticker{position:absolute;bottom:-16px;right:16px;margin:0;background:var(--pink);color:var(--white)}
 
@@ -267,10 +290,128 @@ footer a{color:var(--lime);font-weight:700}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
-  .marquee{overflow-x:auto;scrollbar-width:none}
-  .marquee::-webkit-scrollbar{display:none}
-  .track span[aria-hidden]{display:none}
+  .track{animation:mq 45s linear infinite!important}  /* the strip always moves, just slower */
 }
+
+/* =========================================================
+   D LAYER: portfolio look (jameellzx.github.io) on palette B
+   soft shadows, pill buttons, halo Skool CTAs, floating header
+   ========================================================= */
+:root{--steel:#314B6E;--pill:320px;--bw:2px;
+  --sh:0 2px 6px rgba(14,20,28,.06),0 18px 44px -10px rgba(14,20,28,.28);
+  --sh-sm:0 2px 4px rgba(14,20,28,.06),0 8px 20px -6px rgba(14,20,28,.22)}
+body{background-image:none}
+
+/* header: floating pill bar like the portfolio nav */
+.top{position:sticky;top:0;z-index:60;background:transparent;border:0;padding:12px 0 0}
+.top .wrap{background:var(--steel);border-radius:var(--pill);padding:8px 8px 8px 18px;box-shadow:var(--sh);display:flex;align-items:center;justify-content:space-between}
+.top .handle{color:#fff}
+.top .handle i{background:#fff;color:var(--steel)}
+.top .join{background:#fff;color:var(--steel);border:0;border-radius:var(--pill);box-shadow:none;padding:10px 18px}
+
+/* buttons: pills, soft */
+.btn{border-radius:var(--pill);border-width:var(--bw)}
+.btn:hover{transform:translateY(-2px);box-shadow:var(--sh)}
+.btn:active{transform:translateY(0);box-shadow:var(--sh-sm)}
+.btn-ink{background:var(--ink);color:#fff;box-shadow:var(--sh-sm)}
+.btn-ink:hover,.btn-ink:active{box-shadow:var(--sh)}
+
+/* THE Skool button: steel pill + halo rings + arrow chip */
+.sk-btn{position:relative;display:inline-flex;align-items:center;justify-content:space-between;gap:14px;
+  background:var(--steel);color:#fff;border:0;border-radius:var(--pill);text-decoration:none;
+  font:800 18px/1.25 var(--f-body);padding:10px 10px 10px 26px;padding-inline-start:26px;min-height:62px;
+  box-shadow:0 0 0 8px rgba(49,75,110,.22),0 0 0 18px rgba(49,75,110,.10),var(--sh);transition:transform .2s,box-shadow .2s}
+.sk-btn:hover{transform:translateY(-2px);box-shadow:0 0 0 10px rgba(49,75,110,.26),0 0 0 22px rgba(49,75,110,.12),var(--sh)}
+.sk-btn .ar{flex:none;width:44px;height:44px;border-radius:50%;background:#fff;color:var(--steel);display:grid;place-items:center;transition:transform .2s}
+.sk-btn .ar svg{width:20px;height:20px}
+.sk-btn:hover .ar{transform:translateX(-4px)}
+.sk-btn small{display:block;font-weight:500;font-size:13px;opacity:.8}
+.on-dark .sk-btn,.sk-btn.on-dark{background:var(--lime);color:var(--ink);box-shadow:0 0 0 8px rgba(129,151,172,.28),0 0 0 18px rgba(129,151,172,.12)}
+.on-dark .sk-btn .ar{background:var(--ink);color:#fff}
+@media (prefers-reduced-motion:no-preference){
+  .sk-btn.pulse{animation:halo 3.2s ease-in-out infinite}
+  @keyframes halo{50%{box-shadow:0 0 0 11px rgba(49,75,110,.26),0 0 0 26px rgba(49,75,110,.07),var(--sh)}}
+}
+.hero .ctas{align-items:center}
+.hero .ctas .sk-btn{width:100%}
+.sk-note{font-size:13.5px;color:var(--muted);margin-top:14px}
+
+/* hero: blue block, floating white pill tags */
+.hero{border-bottom:0}
+.hero h1 span{border-radius:24px;transform:rotate(-1.5deg);box-shadow:var(--sh)}
+.sticker{border-width:0;box-shadow:var(--sh-sm);background:var(--steel)}
+.badge{border:0;box-shadow:var(--sh-sm)}
+.badge:nth-child(2),.badge:nth-child(3){background:#fff}
+.art .card{border:0;box-shadow:var(--sh);border-radius:24px}
+.art .tag{background:#fff!important;border:1.5px solid var(--steel);color:var(--steel);border-radius:var(--pill);box-shadow:var(--sh-sm);padding:8px 14px}
+
+/* ticker */
+.marquee{color:#fff;border:0}
+.track span::after{color:var(--lime)}
+
+/* cards and lists: soft, borderless */
+.card{border:0;box-shadow:var(--sh)}
+.flow li{border:0;box-shadow:var(--sh-sm)}
+.flow li::before{border:0}
+.oss{border:0;background:var(--steel);box-shadow:var(--sh-sm);border-radius:var(--pill);padding:10px 20px}
+.bar{border-width:2px}
+.step .n,.step .ck{border-width:2px}
+.feat{border:0;box-shadow:var(--sh-sm)}
+.feat .ic{border:0}
+.curr li{box-shadow:var(--sh-sm)}
+
+/* nudges: white pill cards with steel arrow chip */
+.nudge{border:0;border-radius:22px;background:#fff;box-shadow:var(--sh-sm);padding:14px 14px 14px 18px}
+.nudge b{color:var(--steel)}
+.nudge .ar{flex:none;width:38px;height:38px;border-radius:50%;background:var(--steel);color:#fff;display:grid;place-items:center;margin-inline-start:auto}
+.nudge .ar svg{width:18px;height:18px}
+.dark .nudge{background:color-mix(in srgb,var(--ink) 82%,#fff);color:#fff}
+.dark .nudge b{color:var(--lime)}
+
+/* Skool offer: who-it's-for list */
+.fit{list-style:none;display:grid;gap:10px;margin-top:22px}
+.fit li{display:flex;gap:12px;align-items:flex-start;font-size:17px;line-height:1.55}
+.fit li::before{content:"";flex:none;width:22px;height:22px;margin-top:4px;border-radius:50%;
+  background:var(--lime) url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="%230E141C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>') center/14px no-repeat}
+.skool .photo{border-width:0}
+.skool .offer-cta{margin-top:30px}
+.skool .sk-btn{width:100%}
+
+/* final */
+.final{border-top:0}
+.final .sk-btn{font-size:20px;min-height:68px;padding-inline-start:30px}
+
+/* sticky bar: steel pill */
+.sticky{background:var(--steel);color:#fff;border:0;border-radius:var(--pill);padding:8px 8px 8px 8px;box-shadow:0 0 0 6px rgba(49,75,110,.18),var(--sh)}
+.sticky .go{background:#fff;color:var(--steel);border-radius:var(--pill);box-shadow:none}
+
+/* hero Skool button: white on the blue block so it pops */
+.hero .ctas{grid-template-columns:1fr!important;max-width:520px}
+.hero .sk-btn{background:#fff;color:var(--ink);box-shadow:0 0 0 8px rgba(255,255,255,.35),0 0 0 18px rgba(255,255,255,.15),var(--sh)}
+.hero .sk-btn .ar{background:var(--steel);color:#fff}
+.hero .sk-btn small{color:var(--steel);opacity:1}
+@media (prefers-reduced-motion:no-preference){
+  .hero .sk-btn.pulse{animation:halo-w 3.2s ease-in-out infinite}
+  @keyframes halo-w{50%{box-shadow:0 0 0 11px rgba(255,255,255,.45),0 0 0 26px rgba(255,255,255,.12),var(--sh)}}
+}
+.hero .btn-ink{min-height:62px}
+.nudge b{text-decoration:none;border-bottom:2px solid color-mix(in srgb,var(--steel) 35%,transparent)}
+
+.photo.has-img{background:none;overflow:visible}
+.photo.has-img img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;border-radius:var(--r)}
+.mid{background:var(--steel);border:0}
+.mid .sk-btn{background:#fff;color:var(--ink);box-shadow:0 0 0 8px rgba(255,255,255,.22),0 0 0 18px rgba(255,255,255,.08),var(--sh)}
+.mid .sk-btn .ar{background:var(--steel);color:#fff}
+.dark .nudge .ar{background:var(--lime);color:var(--ink)}
+
+/* portfolio fonts (preview with ?font=portfolio; make default with data-font="portfolio" on <html>) */
+[data-font="portfolio"]{--f-display:"IBM Plex Sans Arabic","Sora",system-ui,sans-serif;--f-body:"IBM Plex Sans Arabic","Sora",system-ui,sans-serif}
+[data-font="portfolio"] h1,[data-font="portfolio"] h2{font-weight:700;letter-spacing:-.02em;line-height:1.15}
+[data-font="portfolio"] h3,[data-font="portfolio"] .sticker,[data-font="portfolio"] .track span,[data-font="portfolio"] .hero .sub,[data-font="portfolio"] .sk-sub{font-weight:700}
+[data-font="portfolio"] .hero h1{font-family:"Sora",system-ui,sans-serif;font-weight:800;letter-spacing:-.04em;font-size:clamp(54px,15.5vw,120px)}
+[data-font="portfolio"] .hero h1 span{padding:10px 18px 8px}
+.hero .wrap>div{min-width:0}
+[data-font="portfolio"] .step .n,[data-font="portfolio"] .curr li::before{font-weight:700}
 </style>
 
 <script>
@@ -317,7 +458,7 @@ if (TRACKING.goatcounter) {
       <p class="sub" id="f-tagline"></p>
       <div class="ctas">
         <a class="btn btn-ink" id="f-cta" href="https://getartcraft.com/" target="_blank" rel="noopener" data-track="out-download"></a>
-        <a class="btn js-skool" href="https://www.skool.com/jameel-ai-2993/about" target="_blank" rel="noopener" data-track="skool-hero">تعلّم تبني بالـ AI معاي</a>
+        <a class="sk-btn pulse js-skool" href="https://www.skool.com/jameel-ai-2993/about" target="_blank" rel="noopener" data-track="skool-hero"><span>تعلّم تبني بالـ AI معاي<small>مجتمع Jameel Ai على Skool</small></span><span class="ar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span></a>
       </div>
       <noscript><p style="margin-top:16px"><a href="https://getartcraft.com/">getartcraft.com</a></p></noscript>
     </div>
@@ -378,9 +519,9 @@ if (TRACKING.goatcounter) {
 <section class="mid" aria-label="عن مجتمع Jameel Ai">
   <div class="wrap">
     <span class="sticker">وقفة سريعة</span>
-    <h2>عجبتك الأداة؟ هذي وحدة بس.</h2>
-    <p>في Jameel Ai أعلمك من الصفر، وبالعربي، شلون تبني أنظمة AI بنفسك بـ Claude Code و AI agents.</p>
-    <a class="btn btn-lime js-skool" href="https://www.skool.com/jameel-ai-2993/about" target="_blank" rel="noopener" data-track="skool-mid">شوف شنو داخل المجتمع</a>
+    <h2>عجبتك؟ تخيّل تبني وحدة مثلها لشغلك.</h2>
+    <p>هذي أداة وحدة من آلاف. في Jameel Ai أعلمك بالعربي ومن الصفر شلون تبني أدواتك وأنظمتك بنفسك بـ Claude Code و AI agents.</p>
+    <a class="sk-btn js-skool" href="https://www.skool.com/jameel-ai-2993/about" target="_blank" rel="noopener" data-track="skool-mid"><span>شوف شنو داخل Jameel Ai</span><span class="ar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span></a>
   </div>
 </section>
 
@@ -398,9 +539,14 @@ if (TRACKING.goatcounter) {
 <section class="skool" id="skool" aria-labelledby="sk-title">
   <div class="wrap sk-grid">
     <div>
-      <span class="sticker">Jameel Ai على Skool</span>
-      <h2 id="sk-title">لا تتفرج بس.<br><em>ابنِ</em> بالـ AI.</h2>
-      <p class="big">تتعلم من الصفر، وبالعربي، شلون تستخدم Claude Code و AI agents عشان تبني أنظمة AI وتطبقها على شغلك أو على بزنس حقيقي.</p>
+      <span class="sticker">مجتمع Jameel Ai على Skool</span>
+      <h2 id="sk-title">لا تجمع أدوات.<br>تعلّم تبنيها.</h2>
+      <p class="big">كل أسبوع تطلع أداة AI جديدة. اللي يفرق مو الأداة، إنك تعرف تبني فيها شي يخدم شغلك. في Jameel Ai أعلمك Claude Code و AI agents بالعربي، من الصفر، خطوة بخطوة.</p>
+      <ul class="fit">
+        <li>ما عندك أي خبرة برمجة؟ عادي، نبدأ من أول خطوة.</li>
+        <li>عندك بزنس وتبي أنظمة تختصر عليك الشغل اليومي.</li>
+        <li>تسوي محتوى وتبي ماكينة تساعدك بالأفكار والمونتاج والنشر.</li>
+      </ul>
 
       <h3 class="sk-sub">شنو تاخذ؟</h3>
       <div class="perks" id="sk-perks"></div>
@@ -409,16 +555,13 @@ if (TRACKING.goatcounter) {
       <ol class="curr" id="sk-curr"></ol>
 
       <p class="honest"><b>بصراحة:</b> ما أوعدك بأرقام ولا دخل. أوعدك بشرح واضح بالعربي، وخطوات تطبقها بنفسك، ومكالمة كل أسبوع.</p>
-      <a class="btn btn-lime btn-block js-skool" href="https://www.skool.com/jameel-ai-2993/about" target="_blank" rel="noopener" data-track="skool-offer">ادخل Jameel Ai على Skool</a>
+      <div class="offer-cta on-dark"><a class="sk-btn js-skool" href="https://www.skool.com/jameel-ai-2993/about" target="_blank" rel="noopener" data-track="skool-offer"><span>ادخل Jameel Ai على Skool<small>تشوف كل شي داخل المجتمع قبل لا تقرر</small></span><span class="ar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span></a></div>
     </div>
 
     <!-- TEMPLATE: Jameel photo. Replace this block with <img src="jameel.jpg" alt="Jameel"> or a <video> of Jameel -->
-    <div class="photo" role="img" aria-label="مكان صورة Jameel">
-      <div>
-        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><circle cx="32" cy="24" r="11"/><path d="M12 56c3-11 11-16 20-16s17 5 20 16"/></svg>
-        صورة Jameel
-      </div>
-      <span class="sticker">هذا أنا</span>
+    <div class="photo has-img">
+      <img src="jameel.jpg" alt="Jameel" width="800" height="800" loading="lazy">
+      <span class="sticker">هذا أنا، Jameel</span>
     </div>
   </div>
 </section>
@@ -426,12 +569,9 @@ if (TRACKING.goatcounter) {
 <!-- ===================== FINAL CTA ===================== -->
 <section class="final" id="final">
   <div class="wrap">
-    <h2>الأداة عندك.<br><span>الخطوة الجاية؟</span></h2>
-    <p>تعلّم تبني أنظمتك الخاصة بالـ AI مع Jameel Ai، بالعربي ومن الصفر.</p>
-    <a class="btn btn-ink js-skool" href="https://www.skool.com/jameel-ai-2993/about" target="_blank" rel="noopener" data-track="skool-final">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l-7 7 7 7"/></svg>
-      انضم لـ Jameel Ai على Skool
-    </a>
+    <h2>الأداة صارت عندك.<br><span>الحين ابنِ أدواتك.</span></h2>
+    <p>Claude Code و AI agents بالعربي ومن الصفر، مع كورس مرتب ومكالمة live كل أسبوع.</p>
+    <a class="sk-btn pulse js-skool" href="https://www.skool.com/jameel-ai-2993/about" target="_blank" rel="noopener" data-track="skool-final"><span>انضم لـ Jameel Ai على Skool</span><span class="ar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span></a>
     <button class="copy-page" type="button" id="copy-page">انسخ رابط هالصفحة وطرّشه لربعك</button>
   </div>
 </section>
@@ -446,7 +586,7 @@ if (TRACKING.goatcounter) {
 
 <!-- ===================== STICKY JOIN BAR (always on, hides over the final CTA) ===================== -->
 <a class="sticky js-skool" id="sticky" href="https://www.skool.com/jameel-ai-2993/about" target="_blank" rel="noopener" data-track="skool-sticky">
-  <span class="tx">تعلّم Claude Code و AI agents بالعربي، من الصفر</span>
+  <span class="tx">تعلّم Claude Code بالعربي، من الصفر</span>
   <span class="go">انضم</span>
 </a>
 
@@ -513,12 +653,12 @@ const FREEBIE = {
    ================================================================= */
 const SKOOL = {
   url: "https://www.skool.com/jameel-ai-2993/about",
-  ticker: ["انضم لـ Jameel Ai على Skool", "تعلّم Claude Code من الصفر", "بالعربي", "AI agents خطوة بخطوة", "مكالمة كل أسبوع"],
+  ticker: ["انضم لـ Jameel Ai على Skool", "تعلّم Claude Code من الصفر", "بالعربي", "AI agents خطوة بخطوة", "مكالمة live كل أسبوع"],
   perks: [
-    { i: "book", t: "كورس كامل خطوة بخطوة" },
-    { i: "call", t: "مكالمة كل أسبوع" },
-    { i: "file", t: "guide مع كل درس" },
-    { i: "chat", t: "بالعربي ومن الصفر" }
+    { i: "book", t: "كورس مرتب من الصفر" },
+    { i: "call", t: "مكالمة live كل أسبوع" },
+    { i: "file", t: "ملف شرح مع كل درس" },
+    { i: "chat", t: "مجتمع عربي تسأل فيه" }
   ],
   curriculum: [
     { t: "البداية من الصفر", d: "Claude Code وكل الأدوات، الـ plans، الـ memory، GitHub backups و CLAUDE.md." },
@@ -559,19 +699,19 @@ const ICONS = {
 /* ================= HERO ART (coloured SVG, no images) ================= */
 const ART = {
   scene3d: `<div class="card"><svg viewBox="0 0 320 230" role="img" aria-label="رسمة لبرنامج فيه مشهد 3D: شخصية ومجسمات وكاميرا">
-  <rect width="320" height="230" fill="#fff"/>
-  <rect width="320" height="30" fill="#0D0D0D"/>
-  <circle cx="18" cy="15" r="5" fill="#FF3EA5"/><circle cx="34" cy="15" r="5" fill="#FFE14D"/><circle cx="50" cy="15" r="5" fill="#C8FF2E"/>
-  <rect x="236" y="8" width="72" height="14" rx="7" fill="#C8FF2E"/><text x="272" y="19" font-family="Rubik,sans-serif" font-size="9" font-weight="900" text-anchor="middle" fill="#0D0D0D">GENERATE</text>
-  <path d="M30 214h260l-50-84H80z" fill="#EEFFC2" stroke="#0D0D0D" stroke-width="2.5"/>
-  <g stroke="#0D0D0D" stroke-opacity=".25" stroke-width="1.4"><path d="M110 130 80 214M140 130l-20 84M170 130v84M200 130l20 84M230 130l30 84M68 150h184M55 172h210M42 194h236"/></g>
-  <g class="float"><path d="m222 120 26 14v28l-26 14-26-14v-28z" fill="#5CE1FF" stroke="#0D0D0D" stroke-width="2.5"/><path d="m196 134 26 14 26-14M222 148v28" fill="none" stroke="#0D0D0D" stroke-width="2.5"/></g>
-  <g class="float2"><circle cx="96" cy="160" r="20" fill="#FF3EA5" stroke="#0D0D0D" stroke-width="2.5"/><circle cx="89" cy="153" r="5" fill="#fff" opacity=".7"/></g>
-  <ellipse cx="160" cy="196" rx="22" ry="5" fill="#0D0D0D" opacity=".18"/>
-  <g stroke="#0D0D0D" stroke-width="4" stroke-linecap="round" fill="none"><path d="M160 152v26M160 178l-10 16M160 178l10 16M160 160l-14-10M160 160l16 6"/></g>
-  <circle cx="160" cy="140" r="11" fill="#FFE14D" stroke="#0D0D0D" stroke-width="2.5"/>
-  <g stroke="#8B5CFF" stroke-width="2" stroke-dasharray="5 5"><path d="M66 74 148 136M66 74l106 66"/></g>
-  <g class="float"><rect x="34" y="54" width="34" height="24" rx="5" fill="#8B5CFF" stroke="#0D0D0D" stroke-width="2.5"/><path d="m68 60 12-6v24l-12-6z" fill="#8B5CFF" stroke="#0D0D0D" stroke-width="2.5"/><circle cx="51" cy="66" r="6" fill="#fff" stroke="#0D0D0D" stroke-width="2"/></g>
+  <rect width="320" height="230" style="fill:var(--white)"/>
+  <rect width="320" height="30" style="fill:var(--ink)"/>
+  <circle cx="18" cy="15" r="5" style="fill:var(--pink)"/><circle cx="34" cy="15" r="5" style="fill:var(--sun)"/><circle cx="50" cy="15" r="5" style="fill:var(--lime)"/>
+  <rect x="236" y="8" width="72" height="14" rx="7" style="fill:var(--lime)"/><text x="272" y="19" font-family="Sora,sans-serif" font-size="9" font-weight="900" text-anchor="middle" style="fill:var(--ink)">GENERATE</text>
+  <path d="M30 214h260l-50-84H80z" style="fill:color-mix(in srgb,var(--lime) 30%,#fff);stroke:var(--ink)" stroke-width="2.5"/>
+  <g style="stroke:var(--ink)" stroke-opacity=".25" stroke-width="1.4"><path d="M110 130 80 214M140 130l-20 84M170 130v84M200 130l20 84M230 130l30 84M68 150h184M55 172h210M42 194h236"/></g>
+  <g class="float"><path d="m222 120 26 14v28l-26 14-26-14v-28z" style="fill:var(--sky);stroke:var(--ink)" stroke-width="2.5"/><path d="m196 134 26 14 26-14M222 148v28" fill="none" style="stroke:var(--ink)" stroke-width="2.5"/></g>
+  <g class="float2"><circle cx="96" cy="160" r="20" style="fill:var(--pink);stroke:var(--ink)" stroke-width="2.5"/><circle cx="89" cy="153" r="5" style="fill:var(--white)" opacity=".7"/></g>
+  <ellipse cx="160" cy="196" rx="22" ry="5" style="fill:var(--ink)" opacity=".18"/>
+  <g style="stroke:var(--ink)" stroke-width="4" stroke-linecap="round" fill="none"><path d="M160 152v26M160 178l-10 16M160 178l10 16M160 160l-14-10M160 160l16 6"/></g>
+  <circle cx="160" cy="140" r="11" style="fill:var(--sun);stroke:var(--ink)" stroke-width="2.5"/>
+  <g style="stroke:var(--violet)" stroke-width="2" stroke-dasharray="5 5"><path d="M66 74 148 136M66 74l106 66"/></g>
+  <g class="float"><rect x="34" y="54" width="34" height="24" rx="5" style="fill:var(--violet);stroke:var(--ink)" stroke-width="2.5"/><path d="m68 60 12-6v24l-12-6z" style="fill:var(--violet);stroke:var(--ink)" stroke-width="2.5"/><circle cx="51" cy="66" r="6" style="fill:var(--white);stroke:var(--ink)" stroke-width="2"/></g>
   </svg></div>
   <span class="tag t1">camera</span><span class="tag t2">3D scene</span>`
 };
@@ -617,6 +757,7 @@ $("mq").innerHTML = tick + SKOOL.ticker.map(t => `<span aria-hidden="true">${t}<
 $("sk-perks").innerHTML = SKOOL.perks.map(p => `<div class="perk"><span class="ic">${ICONS[p.i]}</span><b>${p.t}</b></div>`).join("");
 $("sk-curr").innerHTML = SKOOL.curriculum.map(c => `<li><div><b>${c.t}</b>${c.d ? `<small>${c.d}</small>` : ""}</div></li>`).join("");
 document.querySelectorAll(".js-skool").forEach(a => a.href = SKOOL.url);
+document.querySelector('meta[name="theme-color"]').content = getComputedStyle(document.documentElement).getPropertyValue("--lime").trim();
 
 /* ================= CLICK TRACKING (never blocks navigation) ================= */
 document.addEventListener("click", e => {
