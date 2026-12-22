@@ -1,5 +1,17 @@
-FULL PROMPT
-(the improved version: the first prompt plus everything we fixed along the way)
+THE PROMPT I SENT (my real words, one swear word swapped)
+
+Now try making a pack of dogs chasing a cat. And the main story should be like the cat as the main character, and it's running from the dogs. The dogs are all German Shepherd. They are in a city, and like they're chasing the cat down an alley, and the cat will do parkour and escape from them, and the dogs will follow it. Like make epic stuff, right? You can use whatever you want from our skill arsenal, by the way.
+
+THEN, WHILE IT WAS WORKING, ABOUT THE DOGS AND THE CAT:
+Please, like, make them better, or like, if you find something on the internet better, just use that, please.
+
+AND:
+Can you make me vertical version also for Instagram, please?
+
+
+----------------------------------------
+EXTRA: A MORE DETAILED PROMPT
+(not what I sent. Written after the film was done, from what Claude built and what we fixed. Not tested from scratch.)
 
 Make a realistic 26 second film with code only. Do not use any AI video generation model. Write Python that drives Blender (Cycles, on my GPU).
 
@@ -33,16 +45,6 @@ HOW TO WORK
 - Make a vertical 1080x1920 version with the cameras reframed for a phone, not cropped.
 - Before the full render, tell me how long it will take on my PC.
 - At the end check for missing, black or frozen frames, then give me the MP4.
-
-
-----------------------------------------
-THE FIRST PROMPT I SENT (lightly cleaned up)
-
-Try making a pack of dogs chasing a cat. The main story should be the cat as the main character, and it's running from the dogs. The dogs are all German Shepherds. They are in a city, chasing the cat down an alley. The cat will do parkour and escape from them, and the dogs will follow it. Make it epic. You can use whatever you want from our skill arsenal.
-
-THEN, WHILE IT WAS WORKING:
-- Make the dogs and the cat look better. If you find something better on the internet, use that.
-- Make a vertical version for Instagram too.
 
 
 ----------------------------------------
