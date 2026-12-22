@@ -1,0 +1,56 @@
+FULL PROMPT
+(the improved version: the first prompt plus everything we fixed along the way)
+
+Make a realistic 26 second film with code only. Do not use any AI video generation model. Write Python that drives Blender (Cycles, on my GPU).
+
+STORY
+An orange cat is the hero. Five German Shepherds chase it down a city alley at sunset. The cat does parkour, escapes over the rooftops, and the dogs are left barking below.
+
+SHOTS (8 shots, 24 fps)
+1. The cat comes round the corner, straight at the camera, dogs behind it.
+2. Low side view, running next to the cat, jaws close to its tail.
+3. Close-up of the cat's face, dogs out of focus behind.
+4. The cat jumps over crates and over the camera, the dogs smash through them. Slow motion.
+5. Parkour: dumpster, jump to the wall, run along it, land on the fire escape.
+6. Over the cat's shoulder: the lead dog leaps at it and misses.
+7. From below: the cat jumps the gap between two roofs. Slow motion.
+8. The cat sits safe on the roof edge and looks back.
+
+ANIMALS
+Do not sculpt the animals from code. First look for realistic free 3D models (Objaverse, Sketchfab) with a licence that allows my use. Put them on a skeleton, animate the running and jumping, and grow fur coloured from their own textures. Write every artist, link and licence in CREDITS.txt.
+
+LOOK
+Low warm sun, long shadows, wet ground with puddles, brick walls, depth of field, motion blur, small handheld camera shake.
+
+SOUND
+Real public domain (CC0) dog barks and cat sounds. Paw steps synced to the real foot contacts. Build the music and the other effects in code.
+
+HOW TO WORK
+- Check what is installed first (Blender, ffmpeg, Python) and ask me before you install anything.
+- Show me a test picture of the cat and a dog before you build the rest.
+- Then one test picture from every shot, and a quick low quality preview to check the motion.
+- Fix what looks wrong, then do the full render once.
+- Make a vertical 1080x1920 version with the cameras reframed for a phone, not cropped.
+- Before the full render, tell me how long it will take on my PC.
+- At the end check for missing, black or frozen frames, then give me the MP4.
+
+
+----------------------------------------
+THE FIRST PROMPT I SENT (lightly cleaned up)
+
+Try making a pack of dogs chasing a cat. The main story should be the cat as the main character, and it's running from the dogs. The dogs are all German Shepherds. They are in a city, chasing the cat down an alley. The cat will do parkour and escape from them, and the dogs will follow it. Make it epic. You can use whatever you want from our skill arsenal.
+
+THEN, WHILE IT WAS WORKING:
+- Make the dogs and the cat look better. If you find something better on the internet, use that.
+- Make a vertical version for Instagram too.
+
+
+----------------------------------------
+CREDITS OF MY FILM
+
+3D models (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/), modified: re-rigged, recoloured, fur added
+- "Dog rigged" by Nyilonelycompany (Sketchfab, licence tag: by) https://sketchfab.com/3d-models/c421cc55801544d1b40d30478fb9d88f
+- "THE CAT'S BODY" by ippolitagalloeft (Sketchfab, licence tag: by) https://sketchfab.com/3d-models/04ae93d572904be8b7d53a6ccb71c433
+- "cat Walk" by erinaekasyaharani (Sketchfab, licence tag: by) https://sketchfab.com/3d-models/fc6e597a81ce4dc291dcca6a9e6888ba
+
+Sounds: public domain (CC0) Freesound recordings, no credit required. Everything else is synthesised.
