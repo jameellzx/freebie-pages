@@ -1,0 +1,32 @@
+Edit the speech clip in this folder into a vertical 1080x1920 video at 30 fps, 12 to 40 seconds long. Build all the graphics with code (HTML canvas rendered frame by frame, then FFmpeg). Do not use any AI video generation model.
+
+THE IDEA
+One red dot carries the whole video. It starts as a big red circle behind the speaker's head. Then it turns into the thing he is talking about: the middle of a target, a star, a light, a sun. At the end it comes back behind his head. First tell me in one word what the dot means in this speech.
+
+THE LOOK
+- Only four colours: paper #EFEAE0, black #0C0B0C, red #C9182F, white #F6F3EC. All photos and objects are grey. Nothing else is red, except one important word.
+- Three kinds of pages: paper, black and full red. Use full red twice at most.
+- Cut the speaker out of his background, make him black and white, and keep his whole face in the middle of the frame. Never cut hair or headwear.
+- One real object per page that acts out the word (it flies, misses, opens, shines). No icons, no clip art, no emoji.
+- A little paper grain on everything.
+
+THE WORDS
+- Show only his own words, each one exactly when he says it, coming from blurry to sharp.
+- At most 7 words on a page: one huge heavy word, the rest thin and small.
+- Font: IBM Plex Sans Arabic. If the speech is Arabic, letters must stay joined and read right to left.
+- No subtitles at the bottom.
+
+THE MOTION
+- Each page lasts about 1.5 to 3 seconds, with a very slow push in.
+- Change pages in two ways only: a fast whip with real motion blur, or through the red dot (it grows until it fills the page, or shrinks into the next object).
+- The dot never jumps. It leaves one page and arrives on the next at the same place and size.
+
+THE SOUND
+Clean his voice. Shorten long silences, but never cut or reorder a word. Add quiet effects only for things we can see (paper, hit, whoosh). No music. Final loudness -14 LUFS.
+
+HOW TO WORK
+1. Check which tools are installed and ask me before you install anything.
+2. Transcribe the clip with a time for every word and show me the text, so I can fix mistakes.
+3. Write the plan: one line per page with the words, what the dot is now, what the object does, and how we get to the next page. Wait for my OK.
+4. Show me one still picture from every page. Fix what looks wrong.
+5. Render the full video once, check it for black or frozen frames, and give me the MP4.
